@@ -43,7 +43,7 @@ dbConnect();
     <script>
         function createGroupInputs() {
             var groupNum = $("#groupSelect").val();
-            var container = $("#groupForm");
+            var container = document.getElementById("groupForm");
 
             while (container.hasChildNodes()) {
                 container.removeChild(container.lastChild);
