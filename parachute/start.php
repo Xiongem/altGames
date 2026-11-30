@@ -23,6 +23,36 @@ dbConnect();
 </head>
 <body>
     <?= makeNav() ?>
-    
+    <div class="title-wrapper">
+        <h1 class="title">Parachute</h1>
+    </div>
+    <div class="group-wrapper">
+        <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
+            <select class="group-select" id="groupSelect" onchange="createGroupInputs()">
+                <option>Choose the number of groups</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+            </select>
+        </form>
+    </div>
+    <script>
+        function createGroupInputs() {
+            var groupNum = $("#groupSelect").val();
+
+            for (let i = 0; i < groupNum; i++) {
+                $('#groupForm').append([
+                    $('<div/>',{ "class": "input-wrapper" }).append([
+                        $('<label/>',{ "class": "label", for: "groupName", text: "Group Name:" }),
+                        $('<input>',{ type: "text", "class": "inputs", name: "groupName[]", maxlength: "20" })
+                    ])
+                ]);   
+            }         
+        }
+    </script>
 </body>
 </html>
