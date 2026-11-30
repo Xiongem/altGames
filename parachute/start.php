@@ -38,19 +38,20 @@ dbConnect();
                 <option value="6">6</option>
                 <option value="7">7</option>
             </select>
+            <div class="groups" id="groups"></div>
         </form>
     </div>
     <script>
         function createGroupInputs() {
             var groupNum = $("#groupSelect").val();
-            var container = document.getElementById("groupForm");
+            var container = document.getElementById("groups");
 
             while (container.hasChildNodes()) {
                 container.removeChild(container.lastChild);
             }
 
             for (let i = 0; i < groupNum; i++) {
-                $('#groupForm').append([
+                $('#groups').append([
                     $('<div/>',{ "class": "input-wrapper" }).append([
                         $('<label/>',{ "class": "label", for: "groupName", text: "Group Name:" }),
                         $('<input>',{ type: "text", "class": "inputs", name: "groupName[]", maxlength: "20" })
