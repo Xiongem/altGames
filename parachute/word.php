@@ -28,8 +28,9 @@ $gameID = $_GET["gameID"];
             <h1 class="para-title">Enter Words:</h1>
         </div>
     
-        <form action="" method="post" class="content-wrapper">
-            <input type="text" id="words" maxlength="20" placeholder="Ex: pencil">
+        <form action="php/process-word.php" method="post" class="content-wrapper">
+            <input type="hidden" name="gameID" value="<?=$gameID?>">
+            <input type="text" id="words" name="words" maxlength="20" placeholder="Ex: pencil">
             <div class="button-wrapper">
                 <button type="submit" class="submitBtn" id="submitBtn">Start</button>
             </div>
