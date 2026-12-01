@@ -28,6 +28,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 </head>
 <body>
     <?= makeNav() ?>
+    <div class="para-wrapper">
+        <div class="content-wrapper">
+            <input type="text" class="type">
+        </div>
+    </div>
 
     <script>
     <?php foreach ($words as $key => $value) {
