@@ -31,7 +31,7 @@ dbConnect();
         <div class="group-wrapper">
             <form action="php/process-start.php" method="post" class="group-content" id="groupForm">
                 <div class="select-wrapper">
-                    <label for="groupNumber">Choose the number of groups:</label>
+                    <label class="label" for="groupNumber">Choose the number of groups:</label>
                     <select class="group-select" id="groupSelect" name="groupNumber" onchange="createGroupInputs()">
                         <option>--</option>
                         <option value="1">1</option>

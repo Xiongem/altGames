@@ -23,6 +23,28 @@ $gameID = $_GET["gameID"];
 </head>
 <body>
     <?= makeNav() ?>
+    <div class="para-title-wrapper">
+        <h1 class="para-title">Enter Words:</h1>
+    </div>
+    <form action="" method="post" >
+        <input type="text" id="words" maxlength="20" placeholder="Ex: pencil">
+        <div class="button-wrapper">
+            <button type="submit" class="submitBtn" id="submitBtn">Start</button>
+        </div>
+    </form>
+    <script>
+        $('#words').on('input', function() {
+            var c = this.selectionStart,
+                r = /[^a-z0-9_ ]/gi,
+                v = $(this).val();
+            if(r.test(v)) {
+                $(this).val(v.replace(r, ''));
+                $(this).val(v.toLowerCase());
+                c--;
+            }
+            this.setSelectionRange(c, c);
+        });
+    </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
 </body>
