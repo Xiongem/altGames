@@ -39,7 +39,7 @@ $gameID = $_GET["gameID"];
                 v = $(this).val();
             if(r.test(v)) {
                 $(this).val(v.replace(r, ''));
-                // $(this).val(v.toLowerCase());
+                $(this).val(v.toLowerCase());
                 c--;
             }
             this.setSelectionRange(c, c);
