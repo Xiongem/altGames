@@ -25,7 +25,7 @@ $stmt = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID,
                                                             expiration,
                                                             `group_number`,
                                                             `groups`)
-                                                    VALUES (?, ?, ?, ?, ?,)");
+                                                    VALUES (?, ?, ?, ?, ?)");
     $stmt -> bind_param("issis",
                                 $gameID,
                                 $created,
