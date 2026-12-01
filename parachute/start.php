@@ -52,7 +52,7 @@ dbConnect();
     </div>
     <script>
         function createGroupInputs() {
-            $("#submitBtn").css("display", flex)
+            $("#submitBtn").css("display", "flex")
             var groupNum = $("#groupSelect").val();
             var container = document.getElementById("groups");
 
