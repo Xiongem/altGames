@@ -27,7 +27,7 @@ dbConnect();
         <h1 class="para-title">Parachute</h1>
     </div>
     <div class="wrapper">
-        <img class="wobble-hor-top" id="wiggle-left" src="parachute/images/parachute.png" alt="black and white stick figure parachuting">
+        <img class="wobble-hor-top" id="wiggle-left" src="/parachute/images/parachute.png" alt="black and white stick figure parachuting">
     
         <div class="group-wrapper">
             <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
@@ -48,7 +48,7 @@ dbConnect();
             </form>
         </div>
 
-        <img class="wobble-hor-top" id="wiggle-right" src="parachute/images/parachuteBackwards.png" alt="black and white stick figure parachuting">
+        <img class="wobble-hor-top" id="wiggle-right" src="/parachute/images/parachuteBackwards.png" alt="black and white stick figure parachuting">
     </div>
     <script>
         function createGroupInputs() {
