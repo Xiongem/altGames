@@ -81,6 +81,17 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+    }
+    .group-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+    }
     .submitBtn {
         display: none;
     }
