@@ -26,23 +26,33 @@ dbConnect();
     <div class="para-title-wrapper">
         <h1 class="para-title">Parachute</h1>
     </div>
-    <div class="group-wrapper">
-        <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
-            <select class="group-select" id="groupSelect" onchange="createGroupInputs()">
-                <option>Choose the number of groups</option>
-                <option value="1">1</option>
-                <option value="2">2</option>
-                <option value="3">3</option>
-                <option value="4">4</option>
-                <option value="5">5</option>
-                <option value="6">6</option>
-                <option value="7">7</option>
-            </select>
-            <div class="groups" id="groups"></div>
-        </form>
+    <div class="wrapper">
+        <img class="wobble-hor-top" id="wiggle-left" src="parachute/images/parachute.png" alt="black and white stick figure parachuting">
+    
+        <div class="group-wrapper">
+            <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
+                <select class="group-select" id="groupSelect" onchange="createGroupInputs()">
+                    <option>Choose the number of groups</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                </select>
+                <div class="groups" id="groups"></div>
+                <div class="button-wrapper">
+                    <button type="submit" class="submitBtn" id="submitBtn"></button>
+                </div>
+            </form>
+        </div>
+
+        <img class="wobble-hor-top" id="wiggle-right" src="parachute/images/parachuteBackwards.png" alt="black and white stick figure parachuting">
     </div>
     <script>
         function createGroupInputs() {
+            $("#submitBtn").css("display", flex)
             var groupNum = $("#groupSelect").val();
             var container = document.getElementById("groups");
 
