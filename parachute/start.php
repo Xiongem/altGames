@@ -31,16 +31,19 @@ dbConnect();
     
         <div class="group-wrapper">
             <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
-                <select class="group-select" id="groupSelect" onchange="createGroupInputs()">
-                    <option>Choose the number of groups</option>
-                    <option value="1">1</option>
-                    <option value="2">2</option>
-                    <option value="3">3</option>
-                    <option value="4">4</option>
-                    <option value="5">5</option>
-                    <option value="6">6</option>
-                    <option value="7">7</option>
-                </select>
+                <div class="select-wrapper">
+                    <label for="groupNumber">Choose the number of groups:</label>
+                    <select class="group-select" id="groupSelect" name="groupNumber" onchange="createGroupInputs()">
+                        <option>--</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </div>
                 <div class="groups" id="groups"></div>
                 <div class="button-wrapper">
                     <button type="submit" class="submitBtn" id="submitBtn"></button>
