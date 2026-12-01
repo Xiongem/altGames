@@ -38,13 +38,13 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?php foreach ($words as $key => $value) {
         $word[$i] = $value;
     ?>
-        var output = <?=$word[$i]?>.split('');
-        console.log(output);
+        var output[i] = <?=$word[$i]?>.split('');
+        console.log(output[i]);
 
         $('.type').keyup(function() {
             var v = $(this).val();
 
-            if (v.indexOf(output) !== -1) {
+            if (v.indexOf(output[i]) !== -1) {
                 console.log('contains' + v);
             } else {
                 console.log(v);
