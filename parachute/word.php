@@ -18,7 +18,7 @@ $gameID = $_GET["gameID"];
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="website icon" type="webp" href="../images/favicon.webp">
-    <script src="js/scripts.js"></script>
+    <script src="javascript/scripts.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
 <body>
