@@ -26,12 +26,14 @@ $gameID = $_GET["gameID"];
     <div class="para-title-wrapper">
         <h1 class="para-title">Enter Words:</h1>
     </div>
-    <form action="" method="post" >
-        <input type="text" id="words" maxlength="20" placeholder="Ex: pencil">
-        <div class="button-wrapper">
-            <button type="submit" class="submitBtn" id="submitBtn">Start</button>
-        </div>
-    </form>
+    <div class="wrapper">
+        <form action="" method="post" class="content-wrapper">
+            <input type="text" id="words" maxlength="20" placeholder="Ex: pencil">
+            <div class="button-wrapper">
+                <button type="submit" class="submitBtn" id="submitBtn">Start</button>
+            </div>
+        </form>
+    </div>
     <script>
         $('#words').on('input', function() {
             var c = this.selectionStart,
