@@ -10,8 +10,18 @@ dbConnect();
 
 $gameID = $_POST["gameID"];
 
-
 $words = str_replace(" ", ",", $_POST["words"]);
 $insertWords = strtolower($words);
 
-echo $insertWords;
+$stmt = $_SESSION["conn"] -> prepare("UPDATE `games` SET `words` = ? WHERE `gameID` = ?");
+    $stmt -> bind_param("si",
+                            $insertWords,
+                            $gameID);
+
+if ($stmt -> execute() && $stmt -> affected_rows > 0) {
+    header("Location: /parachute/play.php?gameID=$gameID");
+
+    exit;
+} else {
+    die("failed to update game words");
+}

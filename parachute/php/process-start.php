@@ -36,4 +36,6 @@ $stmt = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID,
 if ($stmt -> execute() && $stmt -> affected_rows > 0) {
     header("Location: /parachute/word.php?gameID=$gameID");
     exit;
+} else {
+    die("failed to insert game info");
 }
