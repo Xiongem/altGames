@@ -23,8 +23,8 @@ dbConnect();
 </head>
 <body>
     <?= makeNav() ?>
-    <div class="title-wrapper">
-        <h1 class="title">Parachute</h1>
+    <div class="para-title-wrapper">
+        <h1 class="para-title">Parachute</h1>
     </div>
     <div class="group-wrapper">
         <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
