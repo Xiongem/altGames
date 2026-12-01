@@ -41,6 +41,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         var i = 0;
         i++;
         var output = "<?=$word[$i]?>".split('');
+        <?php } ?>
         console.log(output);
 
         $('.type').keyup(function() {
@@ -52,7 +53,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 console.log(v);
             }
         });
-    <?php } ?>
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
