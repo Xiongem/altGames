@@ -53,7 +53,7 @@ dbConnect();
             for (let i = 0; i < groupNum; i++) {
                 $('#groups').append([
                     $('<div/>',{ "class": "input-wrapper" }).append([
-                        $('<label/>',{ "class": "label", for: "groupName", text: "Group " + (i+1) " Name:" }),
+                        $('<label/>',{ "class": "label", for: "groupName", text: "Group Name:" }),
                         $('<input>',{ type: "text", "class": "inputs", name: "groupName[]", maxlength: "20" })
                     ])
                 ]);   
