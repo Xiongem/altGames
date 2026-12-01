@@ -23,7 +23,7 @@ if ($groupNames > 1) {
 $stmt = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID, 
                                                             created, 
                                                             expiration,
-                                                            group_number,
+                                                            `group_number`,
                                                             `groups`)
                                                     VALUES (?, ?, ?, ?, ?,)");
     $stmt -> bind_param("issis",
