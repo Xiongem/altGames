@@ -12,6 +12,6 @@ $gameID = $_POST["gameID"];
 
 
 $words = str_replace(" ", ",", $_POST["words"]);
-$insertWords = preg_replace('/\s+/', '_', $words);
+$insertWords = strtolower($words);
 
 echo $insertWords;
