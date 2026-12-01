@@ -3,6 +3,11 @@ require($_SERVER['DOCUMENT_ROOT'] . '/php/utilities.php');
 dbConnect();
 
 $gameID = $_GET["gameID"];
+
+$sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
+    $result = $_SESSION["conn"]->query($sql);
+        $game = $result->fetch_assoc();
+            $words = explode(",",$game["words"]);
 ?>
 
 <!DOCTYPE html>
@@ -25,7 +30,22 @@ $gameID = $_GET["gameID"];
     <?= makeNav() ?>
 
     <script>
+    <?php foreach ($words as $key => $value) {
+        $word[$value];
+    ?>
+        var output = <?=$word[$value]?>.split('');
+        console.log(output);
 
+        $('.type').keyup(function() {
+            var v = $(this).val();
+
+            if (v.indexOf(output) !== -1) {
+                console.log('contains' + v);
+            } else {
+                console.log(v);
+            }
+        });
+    <?php } ?>
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
