@@ -35,7 +35,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     </div>
 
     <script>
-        var output = "<?=$word?>".split('');
+        var output = "<?=$words?>".split('');
         console.log(output);
 
         $('.type').keyup(function() {
