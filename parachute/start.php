@@ -17,7 +17,6 @@ dbConnect();
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/start.css">
     <link rel="website icon" type="webp" href="../images/favicon.webp">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <script src="js/scripts.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
@@ -30,7 +29,7 @@ dbConnect();
         <img class="wobble-hor-top" id="wiggle-left" src="/parachute/images/parachute.png" alt="black and white stick figure parachuting">
     
         <div class="group-wrapper">
-            <form action="process/php-start.php" method="post" class="group-content" id="groupForm">
+            <form action="php/process-start.php" method="post" class="group-content" id="groupForm">
                 <div class="select-wrapper">
                     <label for="groupNumber">Choose the number of groups:</label>
                     <select class="group-select" id="groupSelect" name="groupNumber" onchange="createGroupInputs()">
@@ -73,5 +72,7 @@ dbConnect();
             }         
         }
     </script>
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
 </body>
 </html>
