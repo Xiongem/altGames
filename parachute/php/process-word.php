@@ -11,7 +11,7 @@ dbConnect();
 $gameID = $_POST["gameID"];
 
 
-$words = implode(",", $words);
+$words = implode(",", $_POST["words"]);
 $insertWords = strtolower($words);
 
 echo $insertWords;
