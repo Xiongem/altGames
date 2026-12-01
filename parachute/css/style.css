@@ -8,7 +8,21 @@ body {
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
-    
+    .para-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .para-title-wrapper {
+        text-align: center;
+        width: 100%;
+    }
+    .content-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+    }
 }
 /**
 /** --------------------------------------------

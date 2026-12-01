@@ -23,10 +23,11 @@ $gameID = $_GET["gameID"];
 </head>
 <body>
     <?= makeNav() ?>
-    <div class="para-title-wrapper">
-        <h1 class="para-title">Enter Words:</h1>
-    </div>
-    <div class="wrapper">
+    <div class="para-wrapper">
+        <div class="para-title-wrapper">
+            <h1 class="para-title">Enter Words:</h1>
+        </div>
+    
         <form action="" method="post" class="content-wrapper">
             <input type="text" id="words" maxlength="20" placeholder="Ex: pencil">
             <div class="button-wrapper">
