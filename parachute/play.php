@@ -35,24 +35,18 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     </div>
 
     <script>
-    <?php foreach ($words as $key => $value) {
-            $word[$i] = $value;?>
-        
-            for (let i = 0; i < "<?=$word[$i]?>".length; i++) {
-                var output = "<?=$word[$i]?>".split('');
-                console.log(output);
+        var output = "<?=$word?>".split('');
+        console.log(output);
 
-                $('.type').keyup(function() {
-                    var v = $(this).val();
+        $('.type').keyup(function() {
+            var v = $(this).val();
 
-                    if (v.indexOf(output) !== -1) {
-                        console.log('contains' + v);
-                    } else {
-                        console.log(v);
-                    }
-                });
+            if (v.indexOf(output) !== -1) {
+                console.log('contains' + v);
+            } else {
+                console.log(v);
             }
-        <?php } ?>
+        });
         
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
