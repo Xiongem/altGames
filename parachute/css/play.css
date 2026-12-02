@@ -252,4 +252,7 @@
     .not-included-wrapper {
         width: 20%;
     }
+    .content-wrapper {
+        margin: 1em 0;
+    }
 }
