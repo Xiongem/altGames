@@ -179,6 +179,7 @@
     }
     .not-included {
         display: flex;
+        min-height: 5em;
         border-radius: 10px;
         border: 2px solid red;
     }
