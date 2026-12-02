@@ -32,7 +32,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <div class="para-wrapper">
         <div class="content-wrapper">
             <div class="words" id="words">
-                <h1></h1>
             </div>
         </div>
         <div class="content-wrapper">
