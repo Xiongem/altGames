@@ -186,6 +186,7 @@
     }
     .wrongLetter {
         font-size: 50px;
+        margin: 8px;
     }
     .check-wrapper {
         display: flex;
