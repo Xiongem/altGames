@@ -49,7 +49,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         </div>
         <div class="check-wrapper">
             <input type="text" class="type-letter input" id="letter">
-            <button class="pushable" onclick="checkLetter()" onkeyup="clearWarn()">
+            <button class="pushable" onclick="checkLetter()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
                 <span class="front">Check</span>
@@ -111,6 +111,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             } else {
                 $("#warn").text("Please enter a letter.");
                 $("#letter").focus();
+                setTimeout(clearWarn, 1000);
             }
         }
 
