@@ -70,22 +70,6 @@ body {
         flex-direction: column;
         width: 90%;
     }
-    .words {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-evenly;
-    }
-    .letter-wrapper {
-        border-bottom: 2px solid black;
-        padding: 0 0.5em;
-        margin-bottom: 2em;
-    }
-    .letter {
-        color: #f6f0ff;
-    }
-    .space {
-        width: 1em;
-    }
 }
 /**
 /** --------------------------------------------
