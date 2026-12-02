@@ -180,6 +180,13 @@
         border-radius: 10px;
         border: 2x solid red;
     }
+    .wrong-letter-wrapper {
+        padding: 0 0.5em;
+        margin-bottom: 2em; 
+    }
+    .wrongLetter {
+        font-size: 50px;
+    }
     .check-wrapper {
         display: flex;
         /* flex-direction: column; */

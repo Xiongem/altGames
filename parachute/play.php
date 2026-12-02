@@ -114,6 +114,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                     wrong++;
                     changeImage(wrong);
                     turnTracking();
+                    addWrongLetter(v)
                 }
                 $("#letter").val('');
                 $("#letter").focus();
@@ -122,6 +123,14 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 $("#letter").focus();
                 setTimeout(clearWarn, 1000);
             }
+        }
+
+        function addWrongLetter(letter) {
+            $("#notIncluded").append([
+                $('<div/>',{ "class": "wrong-letter-wrapper" }).append([
+                    $('<h2/>',{ "class": "wrongLetter", text: v })
+                ])
+            ])
         }
 
         function clearWarn() {
