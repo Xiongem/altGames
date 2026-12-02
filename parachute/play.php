@@ -233,19 +233,16 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             function gameOver() {
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end1.png")
-
-                    setTimeout(function() {
-                        $("#gameImage").attr("src", "/parachute/images/game_end2.png")
-
-                        setTimeout(function() {
-                            $("#gameImage").attr("src", "/parachute/images/game_end3.png")
-
-                            setTimeout(function() {
-                                $("#gameImage").attr("src", "/parachute/images/game_over.png")
-                            }, 300)
-                        }, 300)
-                    }, 300)
                 }, 300)
+                setTimeout(function() {
+                    $("#gameImage").attr("src", "/parachute/images/game_end2.png")
+                }, 500)
+                setTimeout(function() {
+                    $("#gameImage").attr("src", "/parachute/images/game_end3.png")
+                }, 700)
+                setTimeout(function() {
+                    $("#gameImage").attr("src", "/parachute/images/game_over.png")
+                }, 1000)
                 // $("#gameImage").attr("src", "/parachute/images/game_over.png")
             }
         }
