@@ -275,6 +275,12 @@
         min-width: 60%;
     }
     .content-wrapper {
-        margin: 3em 0 1em 0;
+        margin: 3em 0;
+    }
+    .words {
+        justify-content: center;
+    }
+    .letter-wrapper {
+        margin: 0 1em 0 1em;
     }
 }
