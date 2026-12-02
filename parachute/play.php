@@ -121,28 +121,44 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             function addShake() {
                 $("#gameImage").addClass("shake-top");
             }
+            function removeShake() {
+                $("#gameImage").removeClass("shake-top");
+            }
             switch (wrong) {
                 case 1:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx1.png")
 
                     setTimeout(addShake, 100);
+                    setTimeout(removeShake, 500);
                     // setTimeout(changePhase, 2000);
                     break;
 
                 case 2:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx2.png")
+
+                    setTimeout(addShake, 100);
+                    setTimeout(removeShake, 500);
                     break;
                 
                 case 3:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx3.png")
+
+                    setTimeout(addShake, 100);
+                    setTimeout(removeShake, 500);
                     break;
 
                 case 4:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx4.png")
+
+                    setTimeout(addShake, 100);
+                    setTimeout(removeShake, 500);
                     break;
 
                 case 5:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx5.png")
+
+                    setTimeout(addShake, 100);
+                    setTimeout(removeShake, 500);
                     break;
             
                 default:
