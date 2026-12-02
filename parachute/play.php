@@ -48,7 +48,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             <div class="words" id="words"></div>
         </div>
         <div class="check-wrapper">
-            <input type="text" class="type-letter" id="letter">
+            <input type="text" class="type-letter input" id="letter">
             <button class="pushable" onclick="checkLetter()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
