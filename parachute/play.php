@@ -105,20 +105,16 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             console.log(turnCounter);
             if (turnCounter == <?=$groupNumber?>) {
                 $('#'+turnCounter).removeClass("turn");
-                // $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter = 1;
 
                 $('#'+turnCounter).addClass("turn");
-                // $('#'+turnCounter).removeClass("not-turn");
             } else {
                 $('#'+turnCounter).removeClass("turn");
-                // $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter++;
 
                 $('#'+turnCounter).addClass("turn");
-                // $('#'+turnCounter).removeClass("not-turn");
             }
         }
         function changeImage(wrong) {
@@ -134,7 +130,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    // setTimeout(changePhase, 2000);
+                    setTimeout(changePhase, 1000);
                     break;
 
                 case 2:
@@ -168,9 +164,32 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 default:
                     break;
             }
-            // function changePhase() {
+            function changePhase() {
+                switch (wrong) {
+                    case 1:
+                        $("#gameImage").attr("src", "/parachute/images/parachute1.png")
+                        break;
 
-            // }
+                    case 2:
+                        $("#gameImage").attr("src", "/parachute/images/parachute2.png")
+                        break;
+
+                    case 3:
+                        $("#gameImage").attr("src", "/parachute/images/parachute3.png")
+                        break;
+
+                    case 4:
+                        $("#gameImage").attr("src", "/parachute/images/parachute4.png")
+                        break;
+
+                    case 5:
+                        $("#gameImage").attr("src", "/parachute/images/parachute5.png")
+                        break;
+                
+                    default:
+                        break;
+                }
+            }
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
