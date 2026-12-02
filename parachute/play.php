@@ -55,7 +55,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     foreach ($displayWord as $key => $value) {?>
                         $("#words").append([
-                            $('<h1/>',{ "class": "letter", id: <?=$key?>, text: <?=$value?> })
+                            $('<h1/>',{ "class": "letter", id: <?=$key?>, text: "<?=$value?>" })
                         ])
                     <?php }
             } ?>
