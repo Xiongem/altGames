@@ -223,6 +223,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     case 5:
                         $("#gameImage").attr("src", "/parachute/images/parachute5.png")
+                        $('h2').css("color", "black");
                         setTimeout(gameOver, 200);
                         break;
                 
