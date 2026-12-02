@@ -37,7 +37,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
     <script>
         var word = "<?=$words?>";  
-        word = word.replace(/,/g , '');
+        word = word.replace(/,/g , ' ');
         var output = word.split('');
             console.log(output);
             
