@@ -181,8 +181,9 @@
     }
     .words {
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
         justify-content: center;
+        align-items: center;
     }
     .letter-wrapper {
         border-bottom: 2px solid black;
