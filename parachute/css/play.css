@@ -163,11 +163,13 @@
     .space {
         width: 1em;
     }
-    /* .check-wrapper {
+    .check-wrapper {
         display: flex;
+        flex-direction: column;
+        align-items: center;
         justify-content: center;
         width: 100%;
-    } */
+    }
     .type-letter {
         margin: 0.5em 1em;
         width: 3em;
