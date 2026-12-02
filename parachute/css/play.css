@@ -232,6 +232,7 @@
 @media only screen and (min-width: 1024px) {
     .layout-wrapper {
         flex-direction: row;
+        padding: 0 1em;
     }
     .groups-wrapper {
         flex-direction: column;
@@ -244,6 +245,9 @@
     }
     .image-wrapper {
         width: 60%;
+    }
+    .game-image {
+        height: 40em;
     }
     .not-included-wrapper {
         width: 20%;
