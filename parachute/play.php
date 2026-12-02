@@ -31,8 +31,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="content-wrapper">
-            <div class="words" id="words">
-            </div>
+            <div class="words" id="words"></div>
         </div>
         <div class="content-wrapper">
             <input type="text" class="type">
@@ -44,7 +43,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             displayWords();
         });
 
-        
+
         var word = "<?=$words?>";  
         word = word.replace(/,/g , '');
         var output = word.split('');
