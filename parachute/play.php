@@ -56,7 +56,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <script>
         $(document).ready(function() {
             displayWords();
-            $('#1').css("background-color", "green");
+            
         });
         function displayWords() {
             <?php foreach ($wordsDisplay as $key => $value) {

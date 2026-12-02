@@ -81,11 +81,10 @@
   }
 }
 .gradient-border {
-  --border-width: 2px;
+  --border-width: 3px;
 
   position: relative;
   text-transform: uppercase;
-  background: #f6f0ff;
   border-radius: 10px;
 
   &::after {
