@@ -177,12 +177,9 @@
         width: 60%;
     }
     .not-included {
+        display: flex;
         border-radius: 10px;
         border: 2px solid red;
-    }
-    .wrong-letter-wrapper {
-        display: flex;
-        padding: 0 0.5em;
     }
     .wrongLetter {
         margin: 8px;
