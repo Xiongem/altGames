@@ -11,6 +11,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $words = $game["words"];
             $groups = explode(",", $game["groups"]);
             $groupNumber = $game["group_number"];
+
+            echo $groupNumber;
 ?>
 
 <!DOCTYPE html>
