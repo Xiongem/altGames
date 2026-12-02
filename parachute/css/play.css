@@ -153,9 +153,7 @@
         height: 30em;
         width: fit-content;
     }
-    .content-wrapper {
-        margin-bottom: 1em;
-    }
+
     .words {
         display: flex;
         flex-direction: row;
