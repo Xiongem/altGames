@@ -167,6 +167,9 @@
     .space {
         width: 1em;
     }
+    .space:last-child {
+        display: none;
+    }
     .check-wrapper {
         display: flex;
         /* flex-direction: column; */
