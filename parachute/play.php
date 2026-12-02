@@ -54,6 +54,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 <span class="edge"></span>
                 <span class="front">Check</span>
             </button>
+        </div>
+        <div class="warn-wrapper">
             <div class="warn" id="warn"></div>
         </div>
     </div>
