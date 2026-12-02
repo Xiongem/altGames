@@ -37,7 +37,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <script>
         <?php foreach ($words as $key => $value) {
             $words[$i] = $value;?>
-        var word = "red";  
+        var word = <?=$words[$i]?>;  
         var output = word.split('');
             console.log(output);
             
@@ -45,7 +45,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             var v = $(this).val();
 
             if (output.indexOf(v) != -1) {
-                console.log('contains' + v);
+                console.log('contains ' + v);
             } else {
                 console.log(v + " not found");
             }
