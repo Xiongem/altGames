@@ -35,7 +35,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         </div>
         <div class="content-wrapper">
             <input type="text" class="type-letter">
-            <button class="button" id="submit" onclick="checkLetter()">check</button>
+            <div class="button" id="submit" onclick="checkLetter()">check</div>
         </div>
     </div>
 
