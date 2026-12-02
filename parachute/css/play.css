@@ -250,6 +250,7 @@
     .layout-wrapper {
         flex-direction: row;
         padding: 0 1em;
+        height: fit-content;
     }
     .groups-wrapper {
         flex-direction: column;
