@@ -37,7 +37,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <script>
         <?php foreach ($words as $key => $value) {
             $words[$i] = $value;?>
-        var word = "<?=$words[$i]?>";  
+        var word = "red";  
         var output = word.split('');
             console.log(output);
             
