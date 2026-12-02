@@ -33,8 +33,9 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="groups-wrapper">
-            <?php foreach ($groups as $key => $groupName) {
-                $i = 0;
+            <?php 
+            $i = 0;
+            foreach ($groups as $key => $groupName) {
                 $i++?>
                 <div class="group" id="<?=$i?>"><?=$groupName?></div>
             <?php } ?>
