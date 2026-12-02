@@ -50,7 +50,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         <div class="check-wrapper">
             <div class="input-wrapper">
                 <label for="letter">Guess a Letter:</label>
-                <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1">
+                <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
             </div>
             <button class="pushable" onclick="checkLetter()">
                 <span class="shadow"></span>
