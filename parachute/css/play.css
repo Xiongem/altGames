@@ -235,4 +235,16 @@
     .layout-wrapper {
         flex-direction: row;
     }
+    .groups-wrapper {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        width: 20%;
+    }
+    .image-wrapper {
+        width: 60%;
+    }
+    .not-included-wrapper {
+        width: 20%;
+    }
 }
