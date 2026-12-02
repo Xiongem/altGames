@@ -94,6 +94,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             } else {
                 console.log(v + " not found");
                 wrong++;
+                changeImage(wrong);
                 turnTracking();
             }
             $("#letter").val('');
@@ -106,7 +107,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 $('#'+turnCounter).css("background-color", "#f6f0ff");
 
                 turnCounter = 1;
-                
+
                 $('#'+turnCounter).css("background-color", "green");
             } else {
                 $('#'+turnCounter).css("background-color", "#f6f0ff");
@@ -114,6 +115,37 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 turnCounter++;
 
                 $('#'+turnCounter).css("background-color", "green");
+            }
+        }
+        function changeImage(wrong) {
+            switch (wrong) {
+                case 1:
+                    $("#gameImage").attr("src", "parachute/images/parachuteEx1.png")
+                    $("#gameImage").addClass("shake-top");
+                    break;
+
+                case 2:
+                    $("#gameImage").attr("src", "parachute/images/parachuteEx2.png")
+                    $("#gameImage").addClass("shake-top");
+                    break;
+                
+                case 3:
+                    $("#gameImage").attr("src", "parachute/images/parachuteEx3.png")
+                    $("#gameImage").addClass("shake-top");
+                    break;
+
+                case 4:
+                    $("#gameImage").attr("src", "parachute/images/parachuteEx4.png")
+                    $("#gameImage").addClass("shake-top");
+                    break;
+
+                case 5:
+                    $("#gameImage").attr("src", "parachute/images/parachuteEx5.png")
+                    $("#gameImage").addClass("shake-top");
+                    break;
+            
+                default:
+                    break;
             }
         }
     </script>
