@@ -23,6 +23,14 @@ body {
         flex-direction: column;
         width: 90%;
     }
+    .words {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    .letter {
+        text-decoration: underline;
+    }
 }
 /**
 /** --------------------------------------------
