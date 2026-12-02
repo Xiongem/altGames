@@ -35,8 +35,9 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     </div>
 
     <script>
-        var output = "<?=$words?>".split('');
-        console.log(output);
+        <?php foreach ($words as $key => $value) {
+            $words[$i] = $value;?>
+        var output = "<?=$words[$i]?>".split('');
 
         $('.type').keyup(function() {
             var v = $(this).val();
@@ -44,10 +45,10 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             if (v.indexOf(output) !== -1) {
                 console.log('contains' + v);
             } else {
-                console.log(v);
+                console.log(v + " not found");
             }
         });
-        
+        <?php } ?>
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
