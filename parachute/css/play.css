@@ -139,6 +139,7 @@
     }
     .not-turn {
     border: 3px solid black;
+    background: #f6f0ff;
 
     position: relative;
     text-transform: uppercase;
@@ -152,7 +153,6 @@
         z-index: -1;
         width: calc(100% + var(--border-width) * 2);
         height: calc(100% + var(--border-width) * 2);
-        background: #f6f0ff;
         background-size: 300% 300%;
         background-position: 0 50%;
         border-radius: 10px;
