@@ -136,26 +136,7 @@
         align-items: center;
         padding: 1em;
         margin: 1em;
-
-        border: 3px solid black;
-        background: #f6f0ff;
-
-        position: relative;
         text-transform: uppercase;
-        border-radius: 10px;
-
-        &::after {
-            position: absolute;
-            content: "";
-            top: calc(-1 * var(--border-width));
-            left: calc(-1 * var(--border-width));
-            z-index: -1;
-            width: calc(100% + var(--border-width) * 2);
-            height: calc(100% + var(--border-width) * 2);
-            background-size: 300% 300%;
-            background-position: 0 50%;
-            border-radius: 10px;
-            }
     }
     .not-turn {
     border: 3px solid black;
