@@ -7,7 +7,7 @@ $gameID = $_GET["gameID"];
 $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     $result = $_SESSION["conn"]->query($sql);
         $game = $result->fetch_assoc();
-            $words = explode(",",$game["words"]);
+            $wordsDisplay = explode(",",$game["words"]);
             $words = $game["words"];
 ?>
 
@@ -31,15 +31,32 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="content-wrapper">
+            <div class="words" id="words">
+                <h1></h1>
+            </div>
+        </div>
+        <div class="content-wrapper">
             <input type="text" class="type">
         </div>
     </div>
 
     <script>
         var word = "<?=$words?>";  
-        word = word.replace(/,/g , ' ');
+        word = word.replace(/,/g , '');
         var output = word.split('');
-            console.log(output);
+
+        function displayWords() {
+            <?php foreach ($wordsDisplay as $key => $value) {
+                $wordsDisplay[$i] = $value;
+                $displayWord = str_split($wordsDisplay[$i]);
+
+                    foreach ($displayWord as $key => $value) {?>
+                        $("#words").append([
+                            $('<h1/>',{ "class": "letter", id: <?=$key?>, text: <?=$value?> })
+                        ])
+                    <?php }
+            } ?>
+        }
             
         $('.type').keyup(function() {
             var v = $(this).val();
