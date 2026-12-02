@@ -10,6 +10,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $wordsDisplay = explode(",",$game["words"]);
             $words = $game["words"];
             $groups = explode(",", $game["groups"]);
+            $groupNumber = $game["group_number"];
 ?>
 
 <!DOCTYPE html>
@@ -102,11 +103,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
         function turnTracking() {
             $('#'+turnCounter).css("background-color", "green");
-
-            var groups = <?=$groups?>;
-            console.log(groups);
             
-            if (turnCounter == groups.length) {
+            if (turnCounter == <?=$groupNumber?>) {
                 turnCounter = 1;
             }
         }
