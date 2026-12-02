@@ -120,27 +120,27 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         function changeImage(wrong) {
             switch (wrong) {
                 case 1:
-                    $("#gameImage").attr("src", "/images/parachuteEx1.png")
+                    $("#gameImage").attr("src", "/parachute/images/parachuteEx1.png")
                     $("#gameImage").addClass("shake-top");
                     break;
 
                 case 2:
-                    $("#gameImage").attr("src", "/images/parachuteEx2.png")
+                    $("#gameImage").attr("src", "/parachute/images/parachuteEx2.png")
                     $("#gameImage").addClass("shake-top");
                     break;
                 
                 case 3:
-                    $("#gameImage").attr("src", "/images/parachuteEx3.png")
+                    $("#gameImage").attr("src", "/parachute/images/parachuteEx3.png")
                     $("#gameImage").addClass("shake-top");
                     break;
 
                 case 4:
-                    $("#gameImage").attr("src", "/images/parachuteEx4.png")
+                    $("#gameImage").attr("src", "/parachute/images/parachuteEx4.png")
                     $("#gameImage").addClass("shake-top");
                     break;
 
                 case 5:
-                    $("#gameImage").attr("src", "/images/parachuteEx5.png")
+                    $("#gameImage").attr("src", "/parachute/images/parachuteEx5.png")
                     $("#gameImage").addClass("shake-top");
                     break;
             
