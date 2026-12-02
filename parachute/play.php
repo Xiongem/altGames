@@ -9,6 +9,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         $game = $result->fetch_assoc();
             $wordsDisplay = explode(",",$game["words"]);
             $words = $game["words"];
+            $groups = explode(",", $game["groups"]);
 ?>
 
 <!DOCTYPE html>
@@ -31,6 +32,13 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 <body>
     <?= makeNav() ?>
     <div class="para-wrapper">
+        <div class="groups-wrapper">
+            <?php foreach ($groups as $key => $groupName) {
+                $i = 0;
+                $i++?>
+                <div class="group" id="<?=$i?>"><?=$groupName?></div>
+            <?php } ?>
+        </div>
         <div class="image-wrapper">
             <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
         </div>

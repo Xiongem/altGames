@@ -4,6 +4,21 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
+    .groups-wrapper {
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%;
+    }
+    .group {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1em;
+        margin: 1em;
+
+        border-radius: 12px;
+        border: 2px solid black;
+    }
     .image-wrapper {
         display: flex;
         justify-content: center;
