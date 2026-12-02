@@ -92,8 +92,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                         ])
                     ])
                 <?php } ?>
+                i++
             <?php } ?>
-            i++
         }
 
         var correct = 0;
