@@ -8,6 +8,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     $result = $_SESSION["conn"]->query($sql);
         $game = $result->fetch_assoc();
             $words = explode(",",$game["words"]);
+            $words = $game["words"];
 ?>
 
 <!DOCTYPE html>
@@ -35,9 +36,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     </div>
 
     <script>
-        <?php foreach ($words as $key => $value) {
-            $words[$i] = $value;?>
-        var word = <?=$words[$i]?>;  
+        var word = "<?=$words?>";  
         var output = word.split('');
             console.log(output);
             
@@ -50,7 +49,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 console.log(v + " not found");
             }
         });
-        <?php } ?>
+
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
