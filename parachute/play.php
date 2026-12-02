@@ -90,12 +90,10 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 console.log('contains ' + v);
                 $('h1:contains(' + v + ')').css("color", "black");
                 correct++;
-                turnCounter++;
                 turnTracking();
             } else {
                 console.log(v + " not found");
                 wrong++;
-                turnCounter++;
                 turnTracking();
             }
             $("#letter").val('');
@@ -105,8 +103,12 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         function turnTracking() {
             console.log(turnCounter);
             
+            $('#'+turnCounter).css("background-color", "#f6f0ff");
+
+            turnCounter++;
+
             $('#'+turnCounter).css("background-color", "green");
-            
+
             if (turnCounter == <?=$groupNumber?>) {
                 turnCounter = 1;
             }
