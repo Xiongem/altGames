@@ -52,7 +52,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             <button class="pushable" onclick="checkLetter()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
-                <span class="front"> Check </span>
+                <span class="front">Check</span>
             </button>
             <!-- <div class="button" id="submit" >check</div> -->
         </div>
