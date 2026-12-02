@@ -74,7 +74,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             } else {
                 console.log(v + " not found");
             }
-            $("#letter").val() = "";
+            $("#letter").val('');
             $("#letter").focus();
         }
     </script>
