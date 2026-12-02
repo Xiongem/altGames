@@ -132,7 +132,7 @@
     }
 
     .turn {
-        --border-width: 1px;
+        --border-width: 2px;
 
         position: relative;
         display: flex;
