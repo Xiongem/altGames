@@ -71,7 +71,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
             if (output.indexOf(v) != -1) {
                 console.log('contains ' + v);
-                $('h1:contains('v')').css("color", "#f6f0ff");
+                $('h1:contains(' + v + ')').css("color", "#f6f0ff");
             } else {
                 console.log(v + " not found");
             }
