@@ -40,6 +40,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     </div>
 
     <script>
+        $(document).ready(function() {
+            displayWords();
+        });
+
+        
         var word = "<?=$words?>";  
         word = word.replace(/,/g , '');
         var output = word.split('');
