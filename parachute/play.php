@@ -49,10 +49,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         </div>
         <div class="check-wrapper">
             <input type="text" class="type-letter input" id="letter">
-            <button class="pushable" onclick="checkLetter()">
+            <button onclick="checkLetter()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
-                <span class="front">Check</span>
+                <span class="front text"> Check
+                </span>
             </button>
             <!-- <div class="button" id="submit" >check</div> -->
         </div>
