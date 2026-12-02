@@ -81,7 +81,6 @@
   }
 }
 .turn {
-  &::after {
     background: linear-gradient(
       60deg,
       hsl(224, 85%, 66%),
@@ -93,8 +92,8 @@
       hsl(134, 85%, 66%),
       hsl(179, 85%, 66%)
     );
+    -webkit-animation: moveGradient 4s alternate infinite;
     animation: moveGradient 4s alternate infinite;
-  }
 }
 
 @keyframes moveGradient {
