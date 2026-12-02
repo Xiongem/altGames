@@ -239,7 +239,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end3.png");
-                }, 400);
+                }, 800);
             }
         }
     </script>
