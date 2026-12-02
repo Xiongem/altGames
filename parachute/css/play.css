@@ -238,19 +238,22 @@
         flex-direction: column;
         justify-content: flex-start;
         align-items: center;
-        width: 30%;
+        width: 20%;
     }
     .group {
         margin: 2em 1em;
     }
     .image-wrapper {
-        width: 40%;
+        width: 60%;
     }
     .game-image {
         height: 40em;
     }
     .not-included-wrapper {
-        width: 30%;
+        width: 20%;
+    }
+    .not-included {
+        width: 70%;
     }
     .content-wrapper {
         margin: 3em 0 1em 0;
