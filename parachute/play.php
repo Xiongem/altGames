@@ -70,6 +70,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             var v = $(this).val();
 
             if (output.indexOf(v) != -1) {
+                console.log('contains ' + v);
                 var letter = $('<h1/>').text(v);
                 letter.css("color", "#f6f0ff");
             } else {
