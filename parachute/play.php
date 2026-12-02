@@ -31,7 +31,9 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="content-wrapper">
-            <div class="words" id="words"></div>
+            <div class="words">
+                <div class="letter-wrapper"  id="words"></div>
+            </div>
         </div>
         <div class="content-wrapper">
             <input type="text" class="type">
@@ -55,9 +57,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     foreach ($displayWord as $key => $value) {?>
                         $("#words").append([
-                            $('<div/>',{ "class": "letter-wrapper" }).append([
-                                $('<h1/>',{ "class": "letter", text: "<?=$value?>" })
-                            ])
+                            $('<h1/>',{ "class": "letter", text: "<?=$value?>" })
                         ])
                     <?php } ?>
                 $("#words").append([
