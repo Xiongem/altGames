@@ -34,7 +34,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             <div class="words" id="words"></div>
         </div>
         <div class="content-wrapper">
-            <input type="text" class="type-letter">
+            <input type="text" class="type-letter" id="letter">
             <div class="button" id="submit" onclick="checkLetter()">check</div>
         </div>
     </div>
@@ -66,7 +66,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             word = word.replace(/,/g , '');
             var output = word.split('');
 
-            var v = $(this).val();
+            var v = $("#letter").val();
 
             if (output.indexOf(v) != -1) {
                 console.log('contains ' + v);
