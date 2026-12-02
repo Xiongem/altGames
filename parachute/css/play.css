@@ -171,6 +171,8 @@
         width: 100%;
     }
     .type-letter {
+        display: flex;
+        justify-content: center;
         margin: 0.5em 1em;
         width: 3em;
     }
