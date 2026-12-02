@@ -168,6 +168,9 @@
         justify-content: center;
         width: 100%;
     }
+    .type-letter {
+        margin: 0.5em 1em;
+    }
 }
 /**
 /** --------------------------------------------

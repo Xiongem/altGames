@@ -143,7 +143,11 @@ body {
   outline: none;
 }
 
-
+    .input {
+        accent-color: hsl(248, 53%, 58%);
+        font-weight: 600;
+        font-size: 48px;
+    }
 
     .para-wrapper {
         display: flex;
