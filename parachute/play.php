@@ -58,6 +58,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                             $('<div/>',{ "class": "letter-wrapper" }).append([
                                 $('<h1/>',{ "class": "letter", text: "<?=$value?>" })
                             ])
+                        ])
+                        $("#words").append([
                             $('<div/>',{ "class": "space" })
                         ])
                     <?php }
