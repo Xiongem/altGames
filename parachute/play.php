@@ -49,12 +49,12 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         </div>
         <div class="check-wrapper">
             <input type="text" class="type-letter input" id="letter">
-            <button class="pushable" onclick="checkLetter()">
+            <button class="pushable" onclick="checkLetter()" onkeyup="clearWarn()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
                 <span class="front">Check</span>
             </button>
-            <!-- <div class="button" id="submit" >check</div> -->
+            <div class="warn" id="warn"></div>
         </div>
     </div>
 
@@ -91,20 +91,28 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             var output = word.split('');
 
             var v = $("#letter").val();
-
-            if (output.indexOf(v) != -1) {
-                console.log('contains ' + v);
-                $('h2:contains(' + v + ')').css("color", "black");
-                correct++;
-                turnTracking();
+            
+            if (v !== "") {
+                if (output.indexOf(v) != -1) {
+                    console.log('contains ' + v);
+                    $('h2:contains(' + v + ')').css("color", "black");
+                    correct++;
+                    turnTracking();
+                } else {
+                    console.log(v + " not found");
+                    wrong++;
+                    changeImage(wrong);
+                    turnTracking();
+                }
+                $("#letter").val('');
+                $("#letter").focus();
             } else {
-                console.log(v + " not found");
-                wrong++;
-                changeImage(wrong);
-                turnTracking();
+                $("#warn").text("Please enter a letter.")
             }
-            $("#letter").val('');
-            $("#letter").focus();
+        }
+
+        function clearWarn() {
+            $("#warn").text("")
         }
 
         function turnTracking() {
