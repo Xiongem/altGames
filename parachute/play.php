@@ -81,7 +81,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 $displayWord = str_split($wordsDisplay[$i]);?>
 
                 $("#words").append([
-                    $('<div/>',{ "class": "word-wrapper" id: "wordWrap"})
+                    $('<div/>',{ "class": "word-wrapper", id: "wordWrap"})
                 ]);
 
                     <?php foreach ($displayWord as $key => $value) {?>
