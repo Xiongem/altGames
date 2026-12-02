@@ -78,13 +78,13 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         function displayWords() {
             <?php foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
-                $displayWord = str_split($wordsDisplay[$i]);?>
+                $displayWord[$i] = str_split($wordsDisplay[$i]);?>
 
                 $("#words").append([
                     $('<div/>',{ "class": "word-wrapper", id: "wordWrap"})
                 ]);
 
-                    <?php foreach ($displayWord as $key => $value) {?>
+                    <?php foreach ($displayWord[$i] as $key => $value) {?>
                         $("#wordWrap").append([
                             $('<div/>',{ "class": "letter-wrapper" }).append([
                                 $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
