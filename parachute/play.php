@@ -32,7 +32,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="image-wrapper">
-            <img class="game-image" id="gameImage" src="/parachute/images/parachute1.png">
+            <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
         </div>
         <div class="content-wrapper">
             <div class="words" id="words"></div>
