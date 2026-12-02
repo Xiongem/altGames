@@ -170,16 +170,18 @@
         height: 30em;
         width: fit-content;
     }
-
+    .content-wrapper {
+        margin-bottom: 2em;
+    }
     .words {
         display: flex;
         flex-direction: row;
-        justify-content: space-evenly;
+        justify-content: center;
     }
     .letter-wrapper {
         border-bottom: 2px solid black;
         padding: 0 0.5em;
-        margin-bottom: 2em; 
+        margin: 0 1em 0 1em;
     }
     .letter {
         color: #f6f0ff;
@@ -276,11 +278,5 @@
     }
     .content-wrapper {
         margin: 3em 0;
-    }
-    .words {
-        justify-content: center;
-    }
-    .letter-wrapper {
-        margin: 0 1em 0 1em;
     }
 }

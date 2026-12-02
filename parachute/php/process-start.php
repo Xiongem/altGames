@@ -20,20 +20,33 @@ if ($groupNames > 1) {
     $insertGroupNames = implode(",", $groupNames);
 }
 
-$stmt = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID, 
+$stmt1 = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID, 
                                                             created, 
                                                             expiration,
                                                             `group_number`,
                                                             `groups`)
                                                     VALUES (?, ?, ?, ?, ?)");
-    $stmt -> bind_param("issis",
+    $stmt1 -> bind_param("issis",
                                 $gameID,
                                 $created,
                                 $expire,
                                 $groupNumber,
                                 $insertGroupNames);
 
-if ($stmt -> execute() && $stmt -> affected_rows > 0) {
+if ($stmt1 -> execute() && $stmt1 -> affected_rows > 0) {
+    // switch ($groupNumber) {
+    //     case 1:
+    //         $stmt2 = $_SESSION["conn"] -> prepare("INSERT INTO `groups` (gameID,
+    //                                                                     `group1_name`)
+    //                                                     VALUES (?, ?)");
+    //         break;
+        
+    //     default:
+    //         # code...
+    //         break;
+    // }
+    
+
     header("Location: /parachute/word.php?gameID=$gameID");
     exit;
 } else {
