@@ -33,6 +33,9 @@ body {
         padding: 0 0.5em;
         margin-bottom: 2em;
     }
+    .space {
+        width: 1em;
+    }
 }
 /**
 /** --------------------------------------------
