@@ -102,15 +102,18 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
         function turnTracking() {
             console.log(turnCounter);
-            
-            $('#'+turnCounter).css("background-color", "#f6f0ff");
-
-            turnCounter++;
-
-            $('#'+turnCounter).css("background-color", "green");
-
             if (turnCounter == <?=$groupNumber?>) {
+                $('#'+turnCounter).css("background-color", "#f6f0ff");
+
                 turnCounter = 1;
+                
+                $('#'+turnCounter).css("background-color", "green");
+            } else {
+                $('#'+turnCounter).css("background-color", "#f6f0ff");
+
+                turnCounter++;
+
+                $('#'+turnCounter).css("background-color", "green");
             }
         }
     </script>
