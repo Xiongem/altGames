@@ -109,7 +109,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 $("#letter").val('');
                 $("#letter").focus();
             } else {
-                $("#warn").text("Please enter a letter.")
+                $("#warn").text("Please enter a letter.");
+                $("#letter").focus();
             }
         }
 
