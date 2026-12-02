@@ -188,7 +188,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     case 5:
                         $("#gameImage").attr("src", "/parachute/images/parachute5.png")
-                        setTimeout(gameOver, 500);
+                        setTimeout(gameOver, 300);
                         break;
                 
                     default:
