@@ -59,11 +59,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                                 $('<h1/>',{ "class": "letter", text: "<?=$value?>" })
                             ])
                         ])
-                        $("#words").append([
-                            $('<div/>',{ "class": "space" })
-                        ])
-                    <?php }
-            } ?>
+                    <?php } ?>
+                $("#words").append([
+                    $('<div/>',{ "class": "space" })
+                ])
+            <?php } ?>
         }
             
         $('.type').keyup(function() {
