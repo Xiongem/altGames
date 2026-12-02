@@ -118,6 +118,7 @@
         display: flex;
         justify-content: space-evenly;
         width: 100%;
+        flex-wrap: wrap;
     }
     .group {
         display: flex;
@@ -126,7 +127,7 @@
         padding: 1em;
         margin: 1em;
         text-transform: uppercase;
-        width: 10em;
+        width: 15em;
 
         border-radius: 10px;
         border: 2px solid black;
