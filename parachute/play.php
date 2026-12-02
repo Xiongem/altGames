@@ -43,7 +43,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         $('.type').keyup(function() {
             var v = $(this).val();
 
-            if (v.indexOf(output) !== -1) {
+            if (v.indexOf(output) != -1) {
                 console.log('contains' + v);
             } else {
                 console.log(v + " not found");
