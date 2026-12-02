@@ -29,7 +29,7 @@ body {
         justify-content: space-evenly;
     }
     .letter-wrapper {
-        text-decoration: underline;
+        border: 2px solid black;
         padding: 0.5em;
         margin-bottom: 2em;
     }
