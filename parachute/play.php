@@ -24,6 +24,14 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     $points = 0;
                 }
                 break;
+
+            case 2:
+                if (isset($point["group2_points"]) && $point["group2_points"] > 0) {
+                    $points = $point["group2_points"];
+                } else {
+                    $points = 0;
+                }
+                break;
             
             default:
                 # code...
