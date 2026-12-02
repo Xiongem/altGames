@@ -170,6 +170,16 @@
     .space:last-child {
         display: none;
     }
+    .not-included-wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 60%;
+    }
+    .not-included {
+        border-radius: 10px;
+        border: 2x solid red;
+    }
     .check-wrapper {
         display: flex;
         /* flex-direction: column; */

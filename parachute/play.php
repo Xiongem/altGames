@@ -47,6 +47,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         <div class="content-wrapper">
             <div class="words" id="words"></div>
         </div>
+        <div class="not-included-wrapper">
+            <label class="warn">Not in Word:</label>
+            <div class="not-included" id="notIncluded"></div>
+        
+        </div>
         <div class="check-wrapper">
             <div class="input-wrapper">
                 <label for="letter">Guess a Letter:</label>
