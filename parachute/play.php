@@ -118,35 +118,39 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             }
         }
         function changeImage(wrong) {
+            function addShake() {
+                $("#gameImage").addClass("shake-top");
+            }
             switch (wrong) {
                 case 1:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx1.png")
-                    $("#gameImage").addClass("shake-top");
+
+                    setTimeout(addShake, 500);
+                    // setTimeout(changePhase, 2000);
                     break;
 
                 case 2:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx2.png")
-                    $("#gameImage").addClass("shake-top");
                     break;
                 
                 case 3:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx3.png")
-                    $("#gameImage").addClass("shake-top");
                     break;
 
                 case 4:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx4.png")
-                    $("#gameImage").addClass("shake-top");
                     break;
 
                 case 5:
                     $("#gameImage").attr("src", "/parachute/images/parachuteEx5.png")
-                    $("#gameImage").addClass("shake-top");
                     break;
             
                 default:
                     break;
             }
+            // function changePhase() {
+
+            // }
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
