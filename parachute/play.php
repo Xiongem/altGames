@@ -232,10 +232,10 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             }
             function gameOver() {
                 $("#gameImage").attr("src", "/parachute/images/game_end1.png");
-                
+
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                }, 300);
+                }, 700);
             }
             function phase1() {
                 $("#gameImage").attr("src", "/parachute/images/game_end1.png");
