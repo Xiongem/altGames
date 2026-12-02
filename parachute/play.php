@@ -11,6 +11,25 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $words = $game["words"];
             $groups = explode(",", $game["groups"]);
             $groupNumber = $game["group_number"];
+
+$sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
+    $result2 = $_SESSION["conn"]->query($sql2);
+        $point = $result2->fetch_assoc();
+
+        switch ($groupNumber) {
+            case 1:
+                if (isset($point["group1_points"]) && $point["group1_points"] > 0) {
+                    $points = $point["group1_points"];
+                } else {
+                    $points = 0;
+                }
+                break;
+            
+            default:
+                # code...
+                break;
+        }
+            
 ?>
 
 <!DOCTYPE html>
@@ -39,7 +58,14 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 $i = 0;
                 foreach ($groups as $key => $groupName) {
                     $i++?>
-                    <div class="group gradient-border" id="<?=$i?>"><?=$groupName?></div>
+                    <div class="group gradient-border" id="<?=$i?>">
+                        <div class="name-wrapper">
+                            <?=$groupName?>
+                        </div>
+                        <div class="points-wrapper">
+                            <?=$points[$i]?>
+                        </div>
+                    </div>
                 <?php } ?>
             </div>
             <div class="image-wrapper">
