@@ -85,11 +85,11 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                         <div class="points-wrapper">
                             <?php switch ($i) {
                                 case 1:
-                                    echo $points1;
+                                    echo "Points: ".$points1;
                                     break;
                                 
                                 case 2:
-                                    echo $points2;
+                                    echo "Points: ".$points2;
                                     break;
                             }?>
                         </div>
