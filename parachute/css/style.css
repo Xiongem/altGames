@@ -58,6 +58,7 @@ body {
     } */
 
     /* From Uiverse.io by PriyanshuGupta28 */ 
+/* From Uiverse.io by PriyanshuGupta28 */ 
 .pushable {
   position: relative;
   background: transparent;
@@ -142,6 +143,7 @@ body {
 .pushable:focus:not(:focus-visible) {
   outline: none;
 }
+
 
     .input {
         accent-color: hsl(248, 53%, 58%);
