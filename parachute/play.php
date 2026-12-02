@@ -11,8 +11,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $words = $game["words"];
             $groups = explode(",", $game["groups"]);
             $groupNumber = $game["group_number"];
-
-            echo $groupNumber;
 ?>
 
 <!DOCTYPE html>
@@ -78,22 +76,24 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $("#letter").focus();
         });
         function displayWords() {
+            var i = 1;
             <?php foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
                 $displayWord[$i] = str_split($wordsDisplay[$i]);?>
 
                 $("#words").append([
-                    $('<div/>',{ "class": "word-wrapper", id: "wordWrap"})
+                    $('<div/>',{ "class": "word-wrapper", id: "wordWrap"+i})
                 ]);
 
-                    <?php foreach ($displayWord[$i] as $key => $value) {?>
-                        $("#wordWrap").append([
-                            $('<div/>',{ "class": "letter-wrapper" }).append([
-                                $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
-                            ])
+                <?php foreach ($displayWord[$i] as $key => $value) {?>
+                    $("#wordWrap"+i).append([
+                        $('<div/>',{ "class": "letter-wrapper" }).append([
+                            $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
                         ])
-                    <?php } ?>
+                    ])
+                <?php } ?>
             <?php } ?>
+            i++
         }
 
         var correct = 0;
