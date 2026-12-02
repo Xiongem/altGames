@@ -173,6 +173,12 @@
     .content-wrapper {
         margin-bottom: 2em;
     }
+    .word-wrapper {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        margin: 0 0.5em;
+    }
     .words {
         display: flex;
         flex-direction: row;
