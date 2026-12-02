@@ -105,20 +105,20 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             console.log(turnCounter);
             if (turnCounter == <?=$groupNumber?>) {
                 $('#'+turnCounter).removeClass("turn");
-                // $('#'+turnCounter).addClass("not-turn");
+                $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter = 1;
 
                 $('#'+turnCounter).addClass("turn");
-                // $('#'+turnCounter).removeClass("not-turn");
+                $('#'+turnCounter).removeClass("not-turn");
             } else {
                 $('#'+turnCounter).removeClass("turn");
-                // $('#'+turnCounter).addClass("not-turn");
+                $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter++;
 
                 $('#'+turnCounter).addClass("turn");
-                // $('#'+turnCounter).removeClass("not-turn");
+                $('#'+turnCounter).removeClass("not-turn");
             }
         }
         function changeImage(wrong) {
