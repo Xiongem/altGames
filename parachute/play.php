@@ -34,7 +34,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             <div class="words" id="words"></div>
         </div>
         <div class="content-wrapper">
-            <input type="text" class="type">
+            <input type="text" class="type-letter">
+            <button class="button" id="submit" onclick="checkLetter()">check</button>
         </div>
     </div>
 
@@ -42,12 +43,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         $(document).ready(function() {
             displayWords();
         });
-
-
-        var word = "<?=$words?>";  
-        word = word.replace(/,/g , '');
-        var output = word.split('');
-
         function displayWords() {
             <?php foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
@@ -65,8 +60,12 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 ])
             <?php } ?>
         }
-            
-        $('.type').keyup(function() {
+           
+        function checkLetter() {
+            var word = "<?=$words?>";  
+            word = word.replace(/,/g , '');
+            var output = word.split('');
+
             var v = $(this).val();
 
             if (output.indexOf(v) != -1) {
@@ -75,8 +74,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             } else {
                 console.log(v + " not found");
             }
-        });
-
+        }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
