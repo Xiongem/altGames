@@ -223,7 +223,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     case 5:
                         $("#gameImage").attr("src", "/parachute/images/parachute5.png")
-                        setTimeout(gameOver, 500);
+                        setTimeout(gameOver, 300);
                         break;
                 
                     default:
@@ -231,19 +231,22 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 }
             }
             function gameOver() {
-                setTimeout(function() {
-                    $("#gameImage").attr("src", "/parachute/images/game_end1.png")
-                }, 300)
-                setTimeout(function() {
-                    $("#gameImage").attr("src", "/parachute/images/game_end2.png")
-                }, 500)
-                setTimeout(function() {
-                    $("#gameImage").attr("src", "/parachute/images/game_end3.png")
-                }, 700)
-                setTimeout(function() {
-                    $("#gameImage").attr("src", "/parachute/images/game_over.png")
-                }, 1000)
-                // $("#gameImage").attr("src", "/parachute/images/game_over.png")
+                setTimeout(phase1, 300);
+                setTimeout(phase2, 500);
+                setTimeout(phase3, 700);
+                setTimeout(phase4, 1000);
+            }
+            function phase1() {
+                $("#gameImage").attr("src", "/parachute/images/game_end1.png")
+            }
+            function phase2() {
+                $("#gameImage").attr("src", "/parachute/images/game_end2.png")
+            }
+            function phase3() {
+                $("#gameImage").attr("src", "/parachute/images/game_end3.png")
+            }
+            function phase4() {
+                $("#gameImage").attr("src", "/parachute/images/game_over.png")
             }
         }
     </script>
