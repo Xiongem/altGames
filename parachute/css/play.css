@@ -178,7 +178,7 @@
     }
     .not-included {
         border-radius: 10px;
-        border: 2x solid red;
+        border: 2px solid red;
     }
     .wrong-letter-wrapper {
         padding: 0 0.5em;
