@@ -30,6 +30,9 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 <body>
     <?= makeNav() ?>
     <div class="para-wrapper">
+        <div class="image-wrapper">
+            <img class="game-image" id="gameImage" src="/parachute/images/parachute1.png">
+        </div>
         <div class="content-wrapper">
             <div class="words" id="words"></div>
         </div>
@@ -68,11 +71,16 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
             var v = $("#letter").val();
 
+            var correct = 0;
+            var wrong = 0;
+
             if (output.indexOf(v) != -1) {
                 console.log('contains ' + v);
                 $('h1:contains(' + v + ')').css("color", "black");
+                correct++;
             } else {
                 console.log(v + " not found");
+                wrong++;
             }
             $("#letter").val('');
             $("#letter").focus();
