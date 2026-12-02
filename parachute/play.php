@@ -38,7 +38,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         <?php foreach ($words as $key => $value) {
             $words[$i] = $value;?>
         var output = "<?=$words[$i]?>".split('');
-
+            console.log(output);
+            
         $('.type').keyup(function() {
             var v = $(this).val();
 
