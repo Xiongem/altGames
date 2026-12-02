@@ -235,15 +235,15 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                }, 400);
+                }, 300);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end3.png");
-                }, 800);
+                }, 600);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end4.png");
-                }, 1200);
+                }, 900);
             }
         }
     </script>
