@@ -175,6 +175,7 @@
         flex-direction: column;
         justify-content: center;
         width: 60%;
+        margin-bottom: 1em;
     }
     .not-included {
         display: flex;
@@ -182,6 +183,7 @@
         border: 2px solid red;
     }
     .wrongLetter {
+        font-size: 26px;
         margin: 8px;
         width: fit-content;
     }
