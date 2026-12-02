@@ -19,17 +19,17 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         switch ($groupNumber) {
             case 1:
                 if (isset($point["group1_points"]) && $point["group1_points"] > 0) {
-                    $points = $point["group1_points"];
+                    $points[$i] = $point["group1_points"];
                 } else {
-                    $points = 0;
+                    $points[$i] = 0;
                 }
                 break;
 
             case 2:
                 if (isset($point["group2_points"]) && $point["group2_points"] > 0) {
-                    $points = $point["group2_points"];
+                    $points[$i] = $point["group2_points"];
                 } else {
-                    $points = 0;
+                    $points[$i] = 0;
                 }
                 break;
             
