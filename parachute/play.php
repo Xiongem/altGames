@@ -66,7 +66,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                     foreach ($displayWord as $key => $value) {?>
                         $("#words").append([
                             $('<div/>',{ "class": "letter-wrapper" }).append([
-                                $('<h1/>',{ "class": "letter", text: "<?=$value?>" })
+                                $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
                             ])
                         ])
                     <?php } ?>
@@ -88,7 +88,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
             if (output.indexOf(v) != -1) {
                 console.log('contains ' + v);
-                $('h1:contains(' + v + ')').css("color", "black");
+                $('h2:contains(' + v + ')').css("color", "black");
                 correct++;
                 turnTracking();
             } else {
