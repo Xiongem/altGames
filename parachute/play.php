@@ -127,7 +127,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
         function addWrongLetter(letter) {
             $("#notIncluded").append([
-                $('<h2/>',{ "class": "wrongLetter", text: letter + "," })
+                $('<div/>',{ "class": "wrongLetter", text: letter + "," })
             ])
         }
 
