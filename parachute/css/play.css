@@ -181,11 +181,13 @@
         border: 2px solid red;
     }
     .wrong-letter-wrapper {
+        display: flex;
         padding: 0 0.5em;
         margin-bottom: 2em; 
     }
     .wrongLetter {
         margin: 8px;
+        width: fit-content;
     }
     .check-wrapper {
         display: flex;
