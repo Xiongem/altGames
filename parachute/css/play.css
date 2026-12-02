@@ -154,7 +154,7 @@
         width: fit-content;
     }
     .content-wrapper {
-        margin: 1em 0;
+        margin-bottom: 1em;
     }
     .words {
         display: flex;
@@ -181,7 +181,7 @@
         flex-direction: column;
         justify-content: center;
         width: 60%;
-        margin-bottom: 1em;
+        margin: 1em 0;
     }
     .not-included {
         display: flex;
