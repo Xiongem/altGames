@@ -231,7 +231,22 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 }
             }
             function gameOver() {
-                $("#gameImage").attr("src", "/parachute/images/game_over.png")
+                setTimeout(function() {
+                    $("#gameImage").attr("src", "/parachute/images/game_end1.png")
+
+                    setTimeout(function() {
+                        $("#gameImage").attr("src", "/parachute/images/game_end2.png")
+
+                        setTimeout(function() {
+                            $("#gameImage").attr("src", "/parachute/images/game_end3.png")
+
+                            setTimeout(function() {
+                                $("#gameImage").attr("src", "/parachute/images/game_over.png")
+                            }, 300)
+                        }, 300)
+                    }, 300)
+                }, 300)
+                // $("#gameImage").attr("src", "/parachute/images/game_over.png")
             }
         }
     </script>
