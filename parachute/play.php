@@ -38,7 +38,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $i = 0;
             foreach ($groups as $key => $groupName) {
                 $i++?>
-                <div class="group" id="<?=$i?>"><?=$groupName?></div>
+                <div class="group gradient-border" id="<?=$i?>"><?=$groupName?></div>
             <?php } ?>
         </div>
         <div class="image-wrapper">
