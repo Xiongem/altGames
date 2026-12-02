@@ -162,6 +162,7 @@
     }
     .letter {
         color: #f6f0ff;
+        font-size: 50px;
     }
     .space {
         width: 1em;
