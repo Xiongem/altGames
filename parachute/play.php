@@ -130,7 +130,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    setTimeout(changePhase, 1000);
+                    setTimeout(changePhase, 700);
                     break;
 
                 case 2:
@@ -138,7 +138,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    setTimeout(changePhase, 1000);
+                    setTimeout(changePhase, 700);
                     break;
                 
                 case 3:
@@ -146,7 +146,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    setTimeout(changePhase, 1000);
+                    setTimeout(changePhase, 700);
                     break;
 
                 case 4:
@@ -154,7 +154,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    setTimeout(changePhase, 1000);
+                    setTimeout(changePhase, 700);
                     break;
 
                 case 5:
@@ -162,7 +162,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                     setTimeout(addShake, 100);
                     setTimeout(removeShake, 500);
-                    setTimeout(changePhase, 1000);
+                    setTimeout(changePhase, 700);
                     break;
             
                 default:
