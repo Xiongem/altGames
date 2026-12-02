@@ -73,7 +73,10 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
                 ])
             <?php } ?>
         }
-           
+        var correct = 0;
+        var wrong = 0;
+        var turnCounter = 1;
+
         function checkLetter() {
             var word = "<?=$words?>";  
             word = word.replace(/,/g , '');
@@ -81,19 +84,31 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
             var v = $("#letter").val();
 
-            var correct = 0;
-            var wrong = 0;
-
             if (output.indexOf(v) != -1) {
                 console.log('contains ' + v);
                 $('h1:contains(' + v + ')').css("color", "black");
                 correct++;
+                turnCounter++;
+                turnTracking();
             } else {
                 console.log(v + " not found");
                 wrong++;
+                turnCounter++;
+                turnTracking();
             }
             $("#letter").val('');
             $("#letter").focus();
+        }
+
+        function turnTracking() {
+            $('#'+turnCounter).css("background-color", "green");
+
+            var groups = <?=$groups?>;
+            console.log(groups);
+            
+            if (turnCounter == groups.length) {
+                turnCounter = 1;
+            }
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
