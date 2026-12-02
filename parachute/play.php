@@ -74,6 +74,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             } else {
                 console.log(v + " not found");
             }
+            v.focus();
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
