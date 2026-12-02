@@ -33,24 +33,25 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 <body>
     <?= makeNav() ?>
     <div class="para-wrapper">
-        <div class="groups-wrapper">
-            <?php 
-            $i = 0;
-            foreach ($groups as $key => $groupName) {
-                $i++?>
-                <div class="group gradient-border" id="<?=$i?>"><?=$groupName?></div>
-            <?php } ?>
-        </div>
-        <div class="image-wrapper">
-            <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
-        </div>
-        <div class="content-wrapper">
-            <div class="words" id="words"></div>
-        </div>
-        <div class="not-included-wrapper">
-            <label class="warn">Not in Word:</label>
-            <div class="not-included" id="notIncluded"></div>
-        
+        <div class="layout-wrapper">
+            <div class="groups-wrapper">
+                <?php 
+                $i = 0;
+                foreach ($groups as $key => $groupName) {
+                    $i++?>
+                    <div class="group gradient-border" id="<?=$i?>"><?=$groupName?></div>
+                <?php } ?>
+            </div>
+            <div class="image-wrapper">
+                <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
+            </div>
+            <div class="content-wrapper">
+                <div class="words" id="words"></div>
+            </div>
+            <div class="not-included-wrapper">
+                <label class="warn">Not in Word:</label>
+                <div class="not-included" id="notIncluded"></div>
+            </div>
         </div>
         <div class="check-wrapper">
             <div class="input-wrapper">

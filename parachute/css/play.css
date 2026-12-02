@@ -125,6 +125,12 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
+    .layout-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
     .groups-wrapper {
         display: flex;
         justify-content: space-evenly;
@@ -226,5 +232,7 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 1024px) {
-    
+    .layout-wrapper {
+        flex-direction: row;
+    }
 }
