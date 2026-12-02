@@ -47,9 +47,14 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         <div class="content-wrapper">
             <div class="words" id="words"></div>
         </div>
-        <div class="content-wrapper">
+        <div class="check-wrapper">
             <input type="text" class="type-letter" id="letter">
-            <div class="button" id="submit" onclick="checkLetter()">check</div>
+            <button class="pushable" onclick="checkLetter()">
+                <span class="shadow"></span>
+                <span class="edge"></span>
+                <span class="front"> Check </span>
+            </button>
+            <!-- <div class="button" id="submit" >check</div> -->
         </div>
     </div>
 
@@ -57,6 +62,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         $(document).ready(function() {
             displayWords();
             $('#1').addClass("turn");
+            $("#letter").focus();
         });
         function displayWords() {
             <?php foreach ($wordsDisplay as $key => $value) {
