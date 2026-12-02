@@ -235,22 +235,11 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                }, 500);
-            }
-            function phase1() {
-                $("#gameImage").attr("src", "/parachute/images/game_end1.png");
-                setTimeout(phase2, 200);
-            }
-            function phase2() {
-                $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                setTimeout(phase3, 200);
-            }
-            function phase3() {
-                $("#gameImage").attr("src", "/parachute/images/game_end3.png");
-                setTimeout(phase4, 200);
-            }
-            function phase4() {
-                $("#gameImage").attr("src", "/parachute/images/game_over.png")
+                }, 400);
+
+                setTimeout(function() {
+                    $("#gameImage").attr("src", "/parachute/images/game_end3.png");
+                }, 400);
             }
         }
     </script>
