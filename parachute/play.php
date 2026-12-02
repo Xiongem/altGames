@@ -56,7 +56,7 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
     <script>
         $(document).ready(function() {
             displayWords();
-            
+            $('#1').addClass("turn");
         });
         function displayWords() {
             <?php foreach ($wordsDisplay as $key => $value) {
@@ -104,17 +104,21 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
         function turnTracking() {
             console.log(turnCounter);
             if (turnCounter == <?=$groupNumber?>) {
-                $('#'+turnCounter).css("background-color", "#f6f0ff");
+                $('#'+turnCounter).removeClass("turn");
+                $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter = 1;
 
-                $('#'+turnCounter).css("background-color", "green");
+                $('#'+turnCounter).addClass("turn");
+                $('#'+turnCounter).removeClass("not-turn");
             } else {
-                $('#'+turnCounter).css("background-color", "#f6f0ff");
+                $('#'+turnCounter).removeClass("turn");
+                $('#'+turnCounter).addClass("not-turn");
 
                 turnCounter++;
 
-                $('#'+turnCounter).css("background-color", "green");
+                $('#'+turnCounter).addClass("turn");
+                $('#'+turnCounter).removeClass("not-turn");
             }
         }
         function changeImage(wrong) {
