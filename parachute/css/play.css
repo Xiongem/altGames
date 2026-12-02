@@ -180,8 +180,8 @@
     }
     .letter-wrapper {
         border-bottom: 2px solid black;
-        padding: 0 0.5em;
-        margin: 0 1em 0 1em;
+        /* padding: 0 0.5em; */
+        margin: 0 0.5em;
     }
     .letter {
         color: #f6f0ff;
