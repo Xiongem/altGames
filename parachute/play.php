@@ -87,11 +87,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             <?php } ?>
         }
 
-        $('#letter').on('input', function() {
-            $('#letter').val().toLowerCase();
-        });
-
-
         var correct = 0;
         var wrong = 0;
         var turnCounter = 1;
