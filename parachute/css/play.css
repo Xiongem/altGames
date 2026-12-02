@@ -241,6 +241,9 @@
         align-items: center;
         width: 20%;
     }
+    .group {
+        margin: 2em 1em;
+    }
     .image-wrapper {
         width: 60%;
     }
