@@ -310,6 +310,7 @@
         height: 100%;
     }
     .group {
+        padding: 1em;
         margin: 2em 1em;
     }
     .image-wrapper {
