@@ -98,10 +98,11 @@
         width: 100%;
     }
     .group-select {
-        width: 3em;
+        width: 4em;
         background-color: black;
         color: #f6f0ff;
         border-radius: 8px;
+        padding: 1em;
     }
     .submitBtn {
         display: none;
