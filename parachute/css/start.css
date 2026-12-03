@@ -101,6 +101,7 @@
         width: 3em;
         background-color: black;
         color: #f6f0ff;
+        border-radius: 8px;
     }
     .submitBtn {
         display: none;
