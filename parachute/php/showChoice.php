@@ -40,7 +40,11 @@ if ($choice == "inPerson") { ?>
     <input class="hide" type="url" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
 
     <div class="button-wrapper space" id="begin">
-        <h1 id="button">Press the button below to begin the game!</h1>
+        <h1 id="button">
+            Words have been entered!
+            <br>
+            Press the button below to begin the game!
+        </h1>
         <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
             <span class="shadow"></span>
             <span class="edge"></span>

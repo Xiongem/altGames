@@ -42,7 +42,7 @@ $gameID = $_GET["gameID"];
                     </div>
                 </div>
                 <div class="choice">
-                    <h2>Only Choosing teh Word?</h2>
+                    <h2>Only Choosing the Word?</h2>
                     <p>Your job is done. You can now close this web page!</p>
                 </div>
             </div>
