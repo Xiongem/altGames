@@ -146,7 +146,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             </div>
                         </div>
                         <div class="inner-wrapper">
-                            <ion-icon name="add-circle"></ion-icon>
+                            <ion-icon size="large" name="add-circle"></ion-icon>
                         </div>
                     </div>
                 <?php } ?>
