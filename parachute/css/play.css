@@ -118,6 +118,9 @@
     .popup-content .button-wrapper {
         margin: 1em 0;
     }
+    .popup-content .pushable {
+        margin: 1em 0;
+    }
     .layout-wrapper {
         display: flex;
         flex-direction: column;
