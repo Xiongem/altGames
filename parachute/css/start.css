@@ -97,6 +97,9 @@
         flex-direction: column;
         width: 100%;
     }
+    .label {
+        font-size: 28px;
+    }
     .group-select {
         width: 4em;
         background-color: black;
