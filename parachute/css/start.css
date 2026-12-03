@@ -102,7 +102,7 @@
         background-color: black;
         color: #f6f0ff;
         border-radius: 8px;
-        padding: 1em;
+        padding: 8px;
     }
     .submitBtn {
         display: none;
