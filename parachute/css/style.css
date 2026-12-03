@@ -155,6 +155,7 @@ body {
         flex-direction: column;
         align-items: center;
         width: 100%;
+        margin-bottom: 3em;
     }
     .para-title-wrapper {
         text-align: center;
