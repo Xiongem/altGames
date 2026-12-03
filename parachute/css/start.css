@@ -114,11 +114,14 @@
         border-radius: 8px;
         padding: 8px;
     }
-    .groups, .input-wrapper {
+    .groups {
         display: flex;
-        justify-content: center;
+        flex-direction: column;
+        align-items: center;
     }
     .input-wrapper {
+        display: flex;
+        justify-content: center;
         margin: 0.5em 0;
     }
     .submitBtn {
