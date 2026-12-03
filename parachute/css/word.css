@@ -48,6 +48,12 @@
         width: 100%;
         margin-bottom: 2em;
     }
+    h1 {
+        text-align: center;
+    }
+    .space {
+        margin: 3em;
+    }
 }
 /**
 /** --------------------------------------------
