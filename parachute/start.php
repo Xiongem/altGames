@@ -48,7 +48,7 @@ dbConnect();
                     <button class="pushable" type="submit" id="submitBtn">
                         <span class="shadow"></span>
                         <span class="edge"></span>
-                        <span class="front">Play Again?</span>
+                        <span class="front">Start!</span>
                     </button>
                 </div>
             </form>
