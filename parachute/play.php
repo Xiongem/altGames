@@ -16,28 +16,6 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     $result2 = $_SESSION["conn"]->query($sql2);
         $point = $result2->fetch_assoc();
 
-        // switch ($groupNumber) {
-        //     case 1:
-        //         if (isset($point["group1_points"]) && $point["group1_points"] > 0) {
-        //             $points[$i] = $point["group1_points"];
-        //         } else {
-        //             $points[$i] = 0;
-        //         }
-        //         break;
-
-        //     case 2:
-        //         if (isset($point["group2_points"]) && $point["group2_points"] > 0) {
-        //             $points[$i] = $point["group2_points"];
-        //         } else {
-        //             $points[$i] = 0;
-        //         }
-        //         break;
-            
-        //     default:
-        //         # code...
-        //         break;
-        // }
-
         if (isset($point["group1_points"]) && $point["group1_points"] > 0) {
             $points1 = $point["group1_points"];
         } else {
@@ -48,6 +26,36 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
             $points2 = $point["group2_points"];
         } else {
             $points2 = 0;
+        }
+
+        if (isset($point["group3_points"]) && $point["group3_points"] > 0) {
+            $points3 = $point["group3_points"];
+        } else {
+            $points3 = 0;
+        }
+
+        if (isset($point["group4_points"]) && $point["group4_points"] > 0) {
+            $points4 = $point["group4_points"];
+        } else {
+            $points4 = 0;
+        }
+
+        if (isset($point["group5_points"]) && $point["group5_points"] > 0) {
+            $points5 = $point["group5_points"];
+        } else {
+            $points5 = 0;
+        }
+
+        if (isset($point["group6_points"]) && $point["group6_points"] > 0) {
+            $points6 = $point["group6_points"];
+        } else {
+            $points6 = 0;
+        }
+
+        if (isset($point["group7_points"]) && $point["group7_points"] > 0) {
+            $points7 = $point["group7_points"];
+        } else {
+            $points7 = 0;
         }
             
 ?>
@@ -90,6 +98,26 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                                 
                                 case 2:
                                     echo "Points: ".$points2;
+                                    break;
+
+                                case 3:
+                                    echo "Points: ".$points3;
+                                    break;
+
+                                case 4:
+                                    echo "Points: ".$points4;
+                                    break;
+
+                                case 5:
+                                    echo "Points: ".$points5;
+                                    break;
+
+                                case 6:
+                                    echo "Points: ".$points6;
+                                    break;
+
+                                case 7:
+                                    echo "Points: ".$points7;
                                     break;
                             }?>
                         </div>
