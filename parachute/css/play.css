@@ -313,6 +313,9 @@
         padding: 1em;
         margin: 2em 1em;
     }
+    .name-wrapper {
+        font-size: 28px;
+    }
     .image-wrapper {
         width: 60%;
     }
