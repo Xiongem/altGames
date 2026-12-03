@@ -19,7 +19,7 @@ $stmt = $_SESSION["conn"] -> prepare("UPDATE `games` SET `words` = ?, `ready` = 
                             $gameID);
 
 if ($stmt -> execute() && $stmt -> affected_rows > 0) {
-    header("Location: /parachute/play.php?gameID=$gameID");
+    header("Location: /parachute/inbetween.php?gameID=$gameID");
 
     exit;
 } else {
