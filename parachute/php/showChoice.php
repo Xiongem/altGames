@@ -39,8 +39,8 @@ if ($choice == "inPerson") { ?>
     <a href="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>"><h1>Start!</h1></a>
     <input class="hide" type="url" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
 
-    <div class="button-wrapper space">
-        <h1 id="button">Press the button below when you're ready:</h1>
+    <div class="button-wrapper space hide" id="begin">
+        <h1 id="button">Press the button below to begin the game!</h1>
         <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
             <span class="shadow"></span>
             <span class="edge"></span>
@@ -51,7 +51,24 @@ if ($choice == "inPerson") { ?>
     <script>
         $(document).ready(function() {
             generateQr();
+            setTimeout(checkReady, 5000);
         });
+
+        function checkReady() {
+            var gameID = <?=$gameID?>;
+
+            $.ajax({
+                url: "php/checkReady.php",
+                method: "post"
+                data: {gameID:gameID},
+                success:function(result) {
+                    if (result == 1) {
+                        $("#begin").removeClass("hide");
+                    }
+                }
+            })
+            setTimeout(checkReady, 5000);
+        }
 
         // Script.js
         // create a new QRCode instance

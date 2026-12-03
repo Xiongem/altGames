@@ -30,7 +30,7 @@ $gameID = $_GET["gameID"];
             <h1 class="para-title">Enter words for others to guess:</h1>
         </div>
 
-        <form action="php/process-word.php" method="post" class="content-wrapper">
+        <form action="php/process-wordOnline.php" method="post" class="content-wrapper">
             <input type="hidden" name="gameID" value="<?=$gameID?>">
             <input type="text" id="words" name="words" maxlength="20" placeholder="Ex: pencil">
             <div class="button-wrapper">
