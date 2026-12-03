@@ -108,7 +108,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 $i = 0;
                 foreach ($groups as $key => $groupName) {
                     $i++?>
-                    <div class="group gradient-border" id="<?=$i?>" onclick="finishGame(1, "<?=$groupName?>", <?=$i?>);">
+                    <div class="group gradient-border" id="<?=$i?>" onclick='finishGame(1, "<?=$groupName?>", <?=$i?>);'>
                         <div class="inner-wrapper">
                             <div class="name-wrapper">
                                 <?=$groupName?>
