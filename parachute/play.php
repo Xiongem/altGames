@@ -87,6 +87,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     <div class="popup-wrapper" id="restartPopup">
         <div class="popup">
             <div class="popup-content">
+                <h1>Play Again?</h1>
                 <div class="pushable" onclick="goBackSame()">
                     <span class="shadow"></span>
                     <span class="edge"></span>
