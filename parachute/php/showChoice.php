@@ -108,7 +108,15 @@ if ($choice == "inPerson") { ?>
             $.ajax({
                 url: "php/resetReady.php",
                 method: "post",
-                data: {gameID:gameID}
+                data: {gameID:gameID},
+                success: function(result) {
+                    if (result == 1) {
+                        window.location.href='/parachute/play.php?gameID=<?=$gameID?>';
+                    } else {
+                        console.log("something went wrong");
+                        
+                    }
+                }
             })
         }
     </script>

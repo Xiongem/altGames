@@ -15,9 +15,9 @@ $stmt = $_SESSION["conn"] -> prepare("UPDATE `games` SET `ready` = 0 WHERE `game
                             $gameID);
 
 if ($stmt -> execute() && $stmt -> affected_rows > 0) {
-    header("Location: /parachute/play.php?gameID=$gameID");
-
+    echo 1;
+    
     exit;
 } else {
-    die("failed to update ready status");
+    echo 0;
 }
