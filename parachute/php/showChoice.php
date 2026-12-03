@@ -41,13 +41,12 @@ if ($choice == "inPerson") { ?>
 
     <div class="button-wrapper space">
         <h1 id="button">Press the button below when you're ready:</h1>
+        <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
+            <span class="shadow"></span>
+            <span class="edge"></span>
+            <span class="front">Start!</span>
+        </button>
     </div>
-    <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
-        <span class="shadow"></span>
-        <span class="edge"></span>
-        <span class="front">Start!</span>
-    </button>
-
 
     <script>
         $(document).ready(function() {
