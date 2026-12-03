@@ -48,8 +48,9 @@
         width: 100%;
         margin-bottom: 2em;
     }
-    h1 {
+    #button {
         text-align: center;
+        margin-bottom: 1em;
     }
     .space {
         margin: 3em;
