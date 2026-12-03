@@ -372,8 +372,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     $('h2').css("color", "black");
                 }, 900);
 
-                $("#checkWrapper").css("display", "flex");
-                $("#finishWrapper").removeClass("hide");
+                $("#checkWrapper").hide();
+                $("#finishWrapper").css("display", "flex");
             }
         }
 
