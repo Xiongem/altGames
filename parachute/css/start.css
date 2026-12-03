@@ -144,6 +144,9 @@
         width: 10em;
         height: fit-content;
     }
+    .wrapper {
+        flex-direction: row;
+    }
 }
 /**
 /** ----------------------------------------
