@@ -122,7 +122,6 @@
     }
     .group {
         display: flex;
-        flex-direction: column;
         justify-content: center;
         align-items: center;
         padding: 1em;
@@ -133,6 +132,15 @@
         border-radius: 10px;
         border: 2px solid black;
         cursor: pointer;
+    }
+    .inner-wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .inner-wrapper:first-child {
+        margin-right: 0.5em;
     }
     .name-wrapper {
         border-bottom: 1px solid black;

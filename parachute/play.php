@@ -109,39 +109,44 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 foreach ($groups as $key => $groupName) {
                     $i++?>
                     <div class="group gradient-border" id="<?=$i?>" onclick="finishGame(1, <?=$groupName?>, <?=$i?>);">
-                        <div class="name-wrapper">
-                            <?=$groupName?>
+                        <div class="inner-wrapper">
+                            <div class="name-wrapper">
+                                <?=$groupName?>
+                            </div>
+                            <div class="points-wrapper">
+                                <?php switch ($i) {
+                                    case 1:
+                                        echo "Points: ".$points1;
+                                        break;
+                                    
+                                    case 2:
+                                        echo "Points: ".$points2;
+                                        break;
+
+                                    case 3:
+                                        echo "Points: ".$points3;
+                                        break;
+
+                                    case 4:
+                                        echo "Points: ".$points4;
+                                        break;
+
+                                    case 5:
+                                        echo "Points: ".$points5;
+                                        break;
+
+                                    case 6:
+                                        echo "Points: ".$points6;
+                                        break;
+
+                                    case 7:
+                                        echo "Points: ".$points7;
+                                        break;
+                                }?>
+                            </div>
                         </div>
-                        <div class="points-wrapper">
-                            <?php switch ($i) {
-                                case 1:
-                                    echo "Points: ".$points1;
-                                    break;
-                                
-                                case 2:
-                                    echo "Points: ".$points2;
-                                    break;
-
-                                case 3:
-                                    echo "Points: ".$points3;
-                                    break;
-
-                                case 4:
-                                    echo "Points: ".$points4;
-                                    break;
-
-                                case 5:
-                                    echo "Points: ".$points5;
-                                    break;
-
-                                case 6:
-                                    echo "Points: ".$points6;
-                                    break;
-
-                                case 7:
-                                    echo "Points: ".$points7;
-                                    break;
-                            }?>
+                        <div class="inner-wrapper">
+                            <ion-icon name="add-circle"></ion-icon>
                         </div>
                     </div>
                 <?php } ?>
