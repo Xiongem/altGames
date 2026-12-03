@@ -39,7 +39,7 @@ if ($choice == "inPerson") { ?>
     <a href="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>"><h1>Start!</h1></a>
     <input class="hide" type="url" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
 
-    <div class="button-wrapper space hide" id="begin">
+    <div class="button-wrapper space" id="begin">
         <h1 id="button">Press the button below to begin the game!</h1>
         <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
             <span class="shadow"></span>
@@ -91,7 +91,7 @@ if ($choice == "inPerson") { ?>
                 data: {gameID:gameID},
                 success:function(result) {
                     if (result == 1) {
-                        $("#begin").removeClass("hide");
+                        $("#begin").css("display", "flex");
                     }
                 }
             })
