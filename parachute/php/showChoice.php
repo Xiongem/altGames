@@ -34,7 +34,7 @@ if ($choice == "inPerson") { ?>
         <div class="sqrcode"></div>
         <div class="qrcode"></div>
     </div>
-    <input type="hidden" id="text" value="<a href='https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>'</a>">
+    <input class="hide" type="url" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
     <script>
         $(document).ready(function() {
             generateQr();
