@@ -37,16 +37,11 @@ if ($choice == "inPerson") { ?>
     <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
     <script>
         $(document).ready(function() {
-            generateQR()
+            generateQR();
         });
 
         function generateQR() {
             const text = document.getElementById("text").value;
-
-            if (!text) {
-                alert("Please enter text or URL");
-                return;
-            }
 
             document.getElementById("qrcode").innerHTML = "";
 
