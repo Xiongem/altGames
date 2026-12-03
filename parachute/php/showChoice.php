@@ -54,21 +54,7 @@ if ($choice == "inPerson") { ?>
             setTimeout(checkReady, 5000);
         });
 
-        function checkReady() {
-            var gameID = <?=$gameID?>;
-
-            $.ajax({
-                url: "php/checkReady.php",
-                method: "post"
-                data: {gameID:gameID},
-                success:function(result) {
-                    if (result == 1) {
-                        $("#begin").removeClass("hide");
-                    }
-                }
-            })
-            setTimeout(checkReady, 5000);
-        }
+        
 
         // Script.js
         // create a new QRCode instance
@@ -95,6 +81,22 @@ if ($choice == "inPerson") { ?>
                         "input"
                     ).value);
         }}
+
+        function checkReady() {
+            var gameID = <?=$gameID?>;
+
+            $.ajax({
+                url: "php/checkReady.php",
+                method: "post"
+                data: {gameID:gameID},
+                success:function(result) {
+                    if (result == 1) {
+                        $("#begin").removeClass("hide");
+                    }
+                }
+            })
+            setTimeout(checkReady, 5000);
+        }
     </script>
     <!-- <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script> -->
 <?php }
