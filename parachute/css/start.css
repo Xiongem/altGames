@@ -125,6 +125,10 @@
         justify-content: center;
         margin: 0.5em 0;
     }
+    .button-wrapper {
+        display: flex;
+        justify-content: center;
+    }
     #wiggle-right, #wiggle-left, #submitBtn {
         display: none;
     }
