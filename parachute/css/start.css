@@ -114,6 +114,12 @@
         border-radius: 8px;
         padding: 8px;
     }
+    .groups {
+        display: flex;
+    }
+    .input-wrapper {
+        margin: 0.5em 0;
+    }
     .submitBtn {
         display: none;
     }
