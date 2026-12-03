@@ -151,7 +151,7 @@
     .wobble-wrapper {
         display: flex;
         justify-content: center;
-        align-items: center;
+        /* align-items: center; */
         width: 30%;
     }
     .group-wrapper {
