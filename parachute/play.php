@@ -173,7 +173,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 <span class="front">Check</span>
             </div>
         </div>
-        <div class="check-wrapper hide" id="finishWrapper">
+        <div class="finish-wrapper" id="finishWrapper">
             <div class="pushable" onclick="showRestartPopup()">
                 <span class="shadow"></span>
                 <span class="edge"></span>

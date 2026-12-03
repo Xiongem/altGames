@@ -258,6 +258,13 @@
         width: 100%;
         margin: 0.5em 0;
     }
+    .finish-wrapper {
+        display: none;
+        align-items: flex-end;
+        justify-content: center;
+        width: 100%;
+        margin: 0.5em 0;
+    }
     .input-wrapper {
         display: flex;
         flex-direction: column;
@@ -315,7 +322,7 @@
     .not-included {
         min-width: 60%;
     }
-    .content-wrapper {
+    .content-wrapper, .finish-wrapper {
         margin: 3em 0;
     }
 }
