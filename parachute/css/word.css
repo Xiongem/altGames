@@ -4,6 +4,9 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
+    .para-title-wrapper {
+        padding: 0 1em;
+    }
     .choice-wrapper {
         display: flex;
         flex-direction: column;
