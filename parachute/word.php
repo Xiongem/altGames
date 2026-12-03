@@ -32,7 +32,11 @@ $gameID = $_GET["gameID"];
             <input type="hidden" name="gameID" value="<?=$gameID?>">
             <input type="text" id="words" name="words" maxlength="20" placeholder="Ex: pencil">
             <div class="button-wrapper">
-                <button type="submit" class="submitBtn" id="submitBtn">Start</button>
+                <button class="pushable" type="submit" id="submitBtn">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Start!</span>
+                </button>
             </div>
         </form>
     </div>
