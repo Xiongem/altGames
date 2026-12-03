@@ -133,6 +133,10 @@
         border-radius: 10px;
         border: 2px solid black;
     }
+    .name-wrapper {
+        border-bottom: 1px solid black;
+        margin-bottom: 0.3em;
+    }
 
     .turn {
         --border-width: 2px;
