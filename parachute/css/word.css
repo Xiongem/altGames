@@ -1,0 +1,58 @@
+/**
+/** ----------------------------------------
+/** Mobile Phones (portrait)
+/** ----------------------------------------
+/***/
+@media only screen and (min-width: 200px) {
+    .choice-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .choice-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .choice {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 1em;
+    }
+    .choice h2 {
+        margin-bottom: 1em;
+    }
+    #words {
+        width: 20em;
+        height: 4em;
+        padding: 8px;
+        border-radius: 8px;
+        margin: 1em 0 3em 0;
+    }
+    .content-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .button-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+}
+/**
+/** --------------------------------------------
+/** Tablet (portrait) Mobile phones (landscape)
+/** --------------------------------------------
+/***/
+@media only screen and (min-width: 601px) {
+
+}
+/**
+/** ----------------------------------------
+/** Desktop
+/** ----------------------------------------
+/***/
+@media only screen and (min-width: 1024px) {
+
+}

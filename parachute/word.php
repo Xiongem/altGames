@@ -24,7 +24,7 @@ $gameID = $_GET["gameID"];
 </head>
 <body>
     <?= makeNav() ?>
-    <div class="choice-wrapper">
+    <div class="choice-wrapper" id="choiceWrapper">
         <div class="choice-content">
             <div class="choice">
                 <h2>Playing in person?</h2>
@@ -44,11 +44,12 @@ $gameID = $_GET["gameID"];
             </div>
         </div>
     </div>
-    <div class="para-wrapper" id="choice">
-        
-    </div>
+    <!--//! AJAX CREATE HTML BELOW -->
+    <div class="para-wrapper" id="choice"></div>
     <script>
         function showChoice(choice) {
+            $("#choiceWrapper").hide();
+            
             $.ajax({
                 url: "php/showChoice.php",
                 method: "post",
