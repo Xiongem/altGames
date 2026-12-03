@@ -87,7 +87,7 @@ if ($choice == "inPerson") { ?>
 
             $.ajax({
                 url: "php/checkReady.php",
-                method: "post"
+                method: "post",
                 data: {gameID:gameID},
                 success:function(result) {
                     if (result == 1) {
