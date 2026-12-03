@@ -64,7 +64,7 @@ body {
   padding: 0px;
   border: none;
   cursor: pointer;
-  min-width: 4em;
+  /* min-width: 4em; */
   outline-offset: 4px;
   outline-color: deeppink;
   transition: filter 250ms;
