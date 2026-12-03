@@ -93,5 +93,5 @@ if ($stmt -> execute() && $stmt -> affected_rows > 0) {
 
     exit;
 } else {
-    echo 0 . $stmt -> error;
+    echo "$stmt -> error";
 }
