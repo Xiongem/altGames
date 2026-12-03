@@ -132,6 +132,7 @@
 
         border-radius: 10px;
         border: 2px solid black;
+        cursor: pointer;
     }
     .name-wrapper {
         border-bottom: 1px solid black;
