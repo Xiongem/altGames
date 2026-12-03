@@ -320,7 +320,7 @@
         width: 20%;
     }
     .not-included {
-        min-width: 40%;
+        width: 60%;
     }
     .content-wrapper, .finish-wrapper {
         margin: 3em 0;
