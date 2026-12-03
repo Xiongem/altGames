@@ -31,25 +31,40 @@ if ($choice == "inPerson") { ?>
         <h2 class="para-title">Scan the QR code below</h2>
     </div>
     <div class="qr-code-container">
-        <div id="qrcode"></div>
+        <div class="sqrcode"></div>
+        <div class="qrcode"></div>
     </div>
     <input type="hidden" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
     <script>
         $(document).ready(function() {
-            generateQR();
+            generateQr();
         });
 
-        function generateQR() {
-            const text = document.getElementById("text").value;
-
-            document.getElementById("qrcode").innerHTML = "";
-
-            new QRCode(document.getElementById("qrcode"), {
-                text: text,
-                width: 200,
-                height: 200
-            });
-        }
+        // Script.js
+        // create a new QRCode instance
+        let qrcode = new QRCode(
+            document.querySelector(".qrcode")
+        );
+        // Initial QR code generation
+        // with a default message
+        qrcode.makeCode("Why did you scan me?");
+        // Function to generate QR
+        // code based on user input
+        function generateQr() {
+            if (
+                document.querySelector("input")
+                    .value === "" ||
+                document.querySelector("input")
+                    .value === " ") {
+                alert(
+                    "Input Field Can not be blank!"
+                );} 
+            else {
+                qrcode.makeCode(
+                    document.querySelector(
+                        "input"
+                    ).value);
+        }}
     </script>
-    <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
+    <!-- <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script> -->
 <?php }
