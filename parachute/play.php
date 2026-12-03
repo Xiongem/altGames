@@ -77,7 +77,20 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     <script src="javascript/scripts.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
-<body>
+<body id="body">
+    <div class="popup-wrapper" id="endPopup">
+        <div class="popup">
+            <!--//! AJAX DISPLAY CONTENT BELOW -->
+            <div class="popup-content" id="result"></div>
+        </div>
+    </div>
+    <div class="popup-wrapper" id="restartPopup">
+        <div class="popup">
+            <div class="popup-content">
+                
+            </div>
+        </div>
+    </div>
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="layout-wrapper">
@@ -86,7 +99,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 $i = 0;
                 foreach ($groups as $key => $groupName) {
                     $i++?>
-                    <div class="group gradient-border" id="<?=$i?>">
+                    <div class="group gradient-border" id="<?=$i?>" onclick="finishGame(1, <?=$groupName?>, <?=$i?>);">
                         <div class="name-wrapper">
                             <?=$groupName?>
                         </div>
@@ -140,11 +153,11 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 <label for="letter">Guess a Letter:</label>
                 <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
             </div>
-            <button class="pushable" onclick="checkLetter()">
+            <div class="pushable" onclick="checkLetter()">
                 <span class="shadow"></span>
                 <span class="edge"></span>
                 <span class="front">Check</span>
-            </button>
+            </div>
         </div>
         <div class="warn-wrapper">
             <div class="warn" id="warn"></div>
@@ -159,8 +172,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         });
         function displayWords() {
             var i = 1;
-            var wordLength = 0;
-            <?php foreach ($wordsDisplay as $key => $value) {
+            <?php $length = 0;
+            foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
                 $displayWord[$i] = str_split($wordsDisplay[$i]);?>
 
@@ -174,8 +187,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
                         ])
                     ])
-                    wordLength++
-                <?php } ?>
+                <?php $length++;
+                } ?>
                 i++
             <?php } ?>            
         }
@@ -196,8 +209,9 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     console.log('contains ' + v);
                     $('h2:contains(' + v + ')').css("color", "black");
                     correct++;
-                    console.log(wordLength);
-                    
+                    if (correct == <?=$length?>) {
+                        finishGame(2);
+                    }
                     turnTracking();
                 } else {
                     console.log(v + " not found");
@@ -336,7 +350,39 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     
                     $('h2').css("color", "black");
                 }, 900);
+
+                setTimeout(finishGame(0), 1200);
             }
+        }
+
+        function finishGame(winLose, groupName, groupID) {
+            $("#endPopup").css("display", "flex");
+            var endPopup = document.getElementById("endPopup");
+            endPopup.scrollIntoView();
+            setTimeout(hideBackground, 500);
+
+            gameID = <?=$gameID?>;
+
+            $.ajax({
+                url: "php/showGameEndPopup.php",
+                method: "post",
+                data: {gameID:gameID,
+                    winLose:winLose,
+                    groupName:groupName,
+                    groupID:groupID},
+                success:function(result) {
+                    $("#result").html(result);
+                }
+            })
+        }
+
+        function updatePoints(gameID, groupID) {
+            $.ajax({
+                url: "php/process-updatePoints.php",
+                method: "post",
+                data: {gameID:gameID,
+                    groupID:groupID}
+            })
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
