@@ -20,27 +20,44 @@ $gameID = $_GET["gameID"];
     <link rel="website icon" type="webp" href="../images/favicon.webp">
     <script src="javascript/scripts.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
 <body>
     <?= makeNav() ?>
-    <div class="para-wrapper">
-        <div class="para-title-wrapper">
-            <h1 class="para-title">Enter Words:</h1>
-        </div>
-    
-        <form action="php/process-word.php" method="post" class="content-wrapper">
-            <input type="hidden" name="gameID" value="<?=$gameID?>">
-            <input type="text" id="words" name="words" maxlength="20" placeholder="Ex: pencil">
-            <div class="button-wrapper">
-                <button class="pushable" type="submit" id="submitBtn">
+    <div class="choice-wrapper">
+        <div class="choice-content">
+            <div class="choice">
+                <h2>Playing in person?</h2>
+                <div class="pushable" onclick="showChoice('inPerson')">
                     <span class="shadow"></span>
                     <span class="edge"></span>
-                    <span class="front">Start!</span>
-                </button>
+                    <span class="front">Click Here</span>
+                </div>
             </div>
-        </form>
+            <div class="choice">
+                <h2>Playing online?</h2>
+                <div class="pushable" onclick="showChoice('online')">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Click Me</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="para-wrapper" id="choice">
+        
     </div>
     <script>
+        function showChoice(choice) {
+            $.ajax({
+                url: "php/showChoice.php",
+                method: "post",
+                data: {choice:choice},
+                success:function(result) {
+                    $("#choice").html(result);
+                }
+            })
+        }
         $('#words').on('input', function() {
             var c = this.selectionStart,
                 r = /[^a-z0-9_ ]/gi,
