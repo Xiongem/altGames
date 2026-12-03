@@ -87,7 +87,16 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     <div class="popup-wrapper" id="restartPopup">
         <div class="popup">
             <div class="popup-content">
-                
+                <div class="pushable" onclick="goBackSame()">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Play with Same Groups?</span>
+                </div>
+                <div class="pushable" onclick="window.location.href='/parachute/start.php'">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Play with Different Groups?</span>
+                </div>
             </div>
         </div>
     </div>
@@ -375,14 +384,38 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 }
             })
         }
+        function hideFinishGamePopup() {
+            $("#endPopup").hide();
+            $("#body").css({"height": "unset", "overflow": "unset"});
+        }
+
+        function showRestartPopup() {
+            hideFinishGamePopup();
+            $("#restartPopup").css("display", "flex");
+            var restartPopup = document.getElementById("restartPopup");
+            restartPopup.scrollIntoView();
+            setTimeout(hideBackground, 500);
+        }
 
         function updatePoints(gameID, groupID) {
             $.ajax({
                 url: "php/process-updatePoints.php",
                 method: "post",
                 data: {gameID:gameID,
-                    groupID:groupID}
+                    groupID:groupID},
+                success:function(result) {
+                    if (result == 1) {
+                        showRestartPopup();
+                    } else {
+                        console.log("failed to update points");
+                        
+                    }
+                }
             })
+        }
+
+        function goBackSame() {
+            window.location.href = "/insider/gm.php?gameID=<?= $gameID ?>";
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>

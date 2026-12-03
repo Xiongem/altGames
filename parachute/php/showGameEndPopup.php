@@ -20,7 +20,7 @@ if ($winLose == 2) { ?>
     <h1>No one Guessed the word in time</h1>
     <p>Better luck next time</p>
     <div class="button-wrapper">
-        <div class="pushable" onclick="">
+        <div class="pushable" onclick="showRestartPopup()">
             <span class="shadow"></span>
             <span class="edge"></span>
             <span class="front">Play Again?</span>
@@ -42,7 +42,7 @@ if ($winLose == 2) { ?>
     <h1>You guessed wrong too many times...</h1>
     <p>Better luck next time</p>
     <div class="button-wrapper">
-        <div class="pushable" onclick="">
+        <div class="pushable" onclick="showRestartPopup()">
             <span class="shadow"></span>
             <span class="edge"></span>
             <span class="front">Play Again?</span>
