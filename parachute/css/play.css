@@ -127,7 +127,7 @@
         align-items: center;
         padding: 1em;
         margin: 1em;
-        text-transform: uppercase;
+        /* text-transform: uppercase; */
         max-width: 10em;
 
         border-radius: 10px;
