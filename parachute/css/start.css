@@ -97,6 +97,11 @@
         flex-direction: column;
         width: 100%;
     }
+    .group-select {
+        width: 3em;
+        background-color: black;
+        color: #f6f0ff;
+    }
     .submitBtn {
         display: none;
     }

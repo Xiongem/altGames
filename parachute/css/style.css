@@ -193,6 +193,7 @@ body {
     .para-title-wrapper {
         text-align: center;
         width: 100%;
+        margin-bottom: 1em;
     }
     .content-wrapper {
         display: flex;
