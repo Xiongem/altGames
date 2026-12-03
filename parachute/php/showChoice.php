@@ -34,7 +34,6 @@ if ($choice == "inPerson") { ?>
         <div id="qrcode"></div>
     </div>
     <input type="hidden" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
-    <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
     <script>
         $(document).ready(function() {
             generateQR();
@@ -52,4 +51,5 @@ if ($choice == "inPerson") { ?>
             });
         }
     </script>
+    <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
 <?php }
