@@ -54,7 +54,7 @@ switch ($groupID) {
         $group1_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group1_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group1_points,
                                     $gameID);
         break;
@@ -63,7 +63,7 @@ switch ($groupID) {
         $group2_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group2_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group2_points,
                                     $gameID);
         break;
@@ -72,7 +72,7 @@ switch ($groupID) {
         $group3_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group3_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group3_points,
                                     $gameID);
         break;
@@ -81,7 +81,7 @@ switch ($groupID) {
         $group4_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group4_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group4_points,
                                     $gameID);
         break;
@@ -90,7 +90,7 @@ switch ($groupID) {
         $group5_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group5_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group5_points,
                                     $gameID);
         break;
@@ -99,7 +99,7 @@ switch ($groupID) {
         $group6_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group6_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group6_points,
                                     $gameID);
         break;
@@ -108,7 +108,7 @@ switch ($groupID) {
         $group7_points++;
 
         $stmt = $_SESSION["conn"] -> prepare("UPDATE `groups` SET `group7_points` = ? WHERE `gameID` = ?");
-            $stmt -> bind_param("si",
+            $stmt -> bind_param("ii",
                                     $group7_points,
                                     $gameID);
         break;
