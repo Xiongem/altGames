@@ -162,7 +162,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         <div class="content-wrapper">
             <div class="words" id="words"></div>
         </div>
-        <div class="check-wrapper">
+        <div class="check-wrapper" id="checkWrapper">
             <div class="input-wrapper">
                 <label for="letter">Guess a Letter:</label>
                 <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
@@ -171,6 +171,13 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 <span class="shadow"></span>
                 <span class="edge"></span>
                 <span class="front">Check</span>
+            </div>
+        </div>
+        <div class="check-wrapper hide" id="finishWrapper">
+            <div class="pushable" onclick="showRestartPopup()">
+                <span class="shadow"></span>
+                <span class="edge"></span>
+                <span class="front">Play Again?</span>
             </div>
         </div>
         <div class="warn-wrapper">
@@ -365,7 +372,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     $('h2').css("color", "black");
                 }, 900);
 
-                setTimeout(finishGame(0), 1200);
+                $("#checkWrapper").hide();
+                $("#finishWrapper").removeClass("hide");
             }
         }
 
@@ -413,7 +421,6 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                         showRestartPopup();
                     } else {
                         console.log("failed to update points");
-                        
                     }
                 }
             })

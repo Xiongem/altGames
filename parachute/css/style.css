@@ -223,3 +223,6 @@ body {
 .warn {
     color: red;
 }
+.hide {
+    display: none;
+}

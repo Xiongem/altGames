@@ -42,17 +42,6 @@ if ($winLose == 2) { ?>
             <span class="front">Play Again?</span>
         </div>
     </div>
-<?php } elseif ($winLose == 0) { ?>
-<!--//? Players made too many wrong guesses and have lost -->
-    <h1>You guessed wrong too many times...</h1>
-    <p>Better luck next time</p>
-    <div class="button-wrapper">
-        <div class="pushable" onclick="showRestartPopup()">
-            <span class="shadow"></span>
-            <span class="edge"></span>
-            <span class="front">Play Again?</span>
-        </div>
-    </div>
 <?php } else { ?>
     <h2>Something went wrong. Please try again.</h2>
 <?php }
