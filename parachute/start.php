@@ -45,7 +45,11 @@ dbConnect();
                 </div>
                 <div class="groups" id="groups"></div>
                 <div class="button-wrapper">
-                    <button type="submit" class="submitBtn" id="submitBtn">Start</button>
+                    <button class="pushable" type="submit" id="submitBtn">
+                        <span class="shadow"></span>
+                        <span class="edge"></span>
+                        <span class="front">Play Again?</span>
+                    </button>
                 </div>
             </form>
         </div>
