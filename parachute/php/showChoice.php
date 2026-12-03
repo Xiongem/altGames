@@ -9,6 +9,7 @@ require($_SERVER['DOCUMENT_ROOT'] . '/php/utilities.php');
 dbConnect();
 
 $choice = $_POST["choice"];
+$gameID = $_POST["gameID"];
 
 if ($choice == "inPerson") { ?>
     <div class="para-title-wrapper">

@@ -53,10 +53,13 @@ $gameID = $_GET["gameID"];
         function showChoice(choice) {
             $("#choiceWrapper").hide();
 
+            var gameID = <?=$gameID?>
+
             $.ajax({
                 url: "php/showChoice.php",
                 method: "post",
-                data: {choice:choice},
+                data: {choice:choice,
+                    gameID:gameID},
                 success:function(result) {
                     $("#choice").html(result);
                 }
