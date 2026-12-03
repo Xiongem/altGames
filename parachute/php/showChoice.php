@@ -45,7 +45,7 @@ if ($choice == "inPerson") { ?>
             <br>
             Press the button below to begin the game!
         </h1>
-        <button class="pushable" onclick="window.location.href='/parachute/play.php?gameID=<?=$gameID?>'">
+        <button class="pushable" onclick="startGame()">
             <span class="shadow"></span>
             <span class="edge"></span>
             <span class="front">Start!</span>
@@ -100,6 +100,16 @@ if ($choice == "inPerson") { ?>
                 }
             })
             setTimeout(checkReady, 5000);
+        }
+
+        function startGame() {
+            var gameID = <?=$gameID?>;
+
+            $.ajax({
+                url: "php/resetReady.php",
+                method: "post",
+                data: {gameID:gameID}
+            })
         }
     </script>
     <!-- <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script> -->
