@@ -421,7 +421,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     if (result == 1) {
                         showRestartPopup();
                     } else {
-                        console.log("failed to update points");
+                        console.log(result);
                     }
                 }
             })
