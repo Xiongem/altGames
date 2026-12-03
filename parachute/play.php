@@ -230,6 +230,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     console.log('contains ' + v);
                     $('h2:contains(' + v + ')').css("color", "black");
                     correct++;
+                    console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
+                    
                     if (correct == <?=$length?>) {
                         finishGame(2);
                     }
@@ -261,7 +263,6 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         }
 
         function turnTracking() {
-            console.log(turnCounter);
             if (turnCounter == <?=$groupNumber?>) {
                 $('#'+turnCounter).removeClass("turn");
 
