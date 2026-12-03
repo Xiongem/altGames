@@ -74,7 +74,7 @@ dbConnect();
                 $('#groups').append([
                     $('<div/>',{ "class": "input-wrapper" }).append([
                         $('<label/>',{ "class": "label", for: "groupName", text: "Group Name:" }),
-                        $('<input>',{ type: "text", "class": "inputs", name: "groupName[]", maxlength: "20" })
+                        $('<input>',{ type: "text", "class": "input", name: "groupName[]", maxlength: "20" })
                     ])
                 ]);   
             }         
