@@ -15,13 +15,39 @@ $groupID = $_POST["groupID"];
 $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     $result2 = $_SESSION["conn"]->query($sql2);
         $point = $result2->fetch_assoc();
+
+        if (isset($point["group1_points"])) {
             $group1_points = $point["group1_points"];
+        } else {
+            $group1_points = 0;
+        }
+        if (isset($point["group2_points"])) {
             $group2_points = $point["group2_points"];
+        } else {
+            $group2_points = 0;
+        }
+        if (isset($point["group3_points"])) {
             $group3_points = $point["group3_points"];
+        } else {
+            $group3_points = 0;
+        }if (isset($point["group4_points"])) {
             $group4_points = $point["group4_points"];
+        } else {
+            $group4_points = 0;
+        }if (isset($point["group5_points"])) {
             $group5_points = $point["group5_points"];
+        } else {
+            $group5_points = 0;
+        }if (isset($point["group6_points"])) {
             $group6_points = $point["group6_points"];
+        } else {
+            $group6_points = 0;
+        }if (isset($point["group7_points"])) {
             $group7_points = $point["group7_points"];
+        } else {
+            $group7_points = 0;
+        }
+            
 
 switch ($groupID) {
     case 1:
