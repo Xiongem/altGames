@@ -36,7 +36,7 @@ if ($choice == "inPerson") { ?>
         <div class="qrcode"></div>
     </div>
     <h2>Or click this link:</h2>
-    <a href="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">Start!</a>
+    <a href="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>"><h1>Start!</h1></a>
     <input class="hide" type="url" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
     <script>
         $(document).ready(function() {
