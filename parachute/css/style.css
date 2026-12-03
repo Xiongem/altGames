@@ -110,6 +110,7 @@ body {
   color: white;
   font-weight: 600;
   text-transform: uppercase;
+  text-align: center;
   letter-spacing: 1.5px;
   font-size: 1rem;
   transform: translateY(-4px);
