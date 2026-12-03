@@ -108,8 +108,11 @@
 /** ----------------------------------------
 /***/
 @media only screen and (min-width: 200px) {
-    .popup-content h1, .popup-content p {
-        margin: 1em 0;
+    .popup-content h1 {
+        margin: 0.5em 0;
+    }
+    .popup-content p {
+        margin: 1em;
     }
     .layout-wrapper {
         display: flex;
