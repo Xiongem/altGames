@@ -34,21 +34,19 @@ $stmt1 = $_SESSION["conn"] -> prepare("INSERT INTO `games` (gameID,
                                 $insertGroupNames);
 
 if ($stmt1 -> execute() && $stmt1 -> affected_rows > 0) {
-    // switch ($groupNumber) {
-    //     case 1:
-    //         $stmt2 = $_SESSION["conn"] -> prepare("INSERT INTO `groups` (gameID,
-    //                                                                     `group1_name`)
-    //                                                     VALUES (?, ?)");
-    //         break;
-        
-    //     default:
-    //         # code...
-    //         break;
-    // }
-    
+            $stmt2 = $_SESSION["conn"] -> prepare("INSERT INTO `groups` (gameID) VALUES (?)");
+                $stmt2 -> bind_param("i",
+                                    $gameID);
 
-    header("Location: /parachute/word.php?gameID=$gameID");
-    exit;
+
+    if ($stmt2 -> execute() && $stmt2 -> affected_rows > 0) {
+
+        header("Location: /parachute/word.php?gameID=$gameID");
+        exit;
+
+    } else {
+        die("failed to insert points");
+    }
 } else {
     die("failed to insert game info");
 }
