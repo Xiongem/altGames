@@ -242,6 +242,7 @@
     }
     .not-included {
         display: flex;
+        width: 100%;
         min-height: 3em;
         border-radius: 10px;
         border: 2px solid red;
@@ -318,7 +319,6 @@
         height: 40em;
     }
     .not-included-wrapper {
-
         width: 20%;
     }
     .not-included {
