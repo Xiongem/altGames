@@ -12,8 +12,6 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $groups = explode(",", $game["groups"]);
             $groupNumber = $game["group_number"];
 
-            echo count($wordsDisplay);
-
 $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     $result2 = $_SESSION["conn"]->query($sql2);
         $point = $result2->fetch_assoc();
@@ -161,6 +159,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         });
         function displayWords() {
             var i = 1;
+            var v = 0;
             <?php foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
                 $displayWord[$i] = str_split($wordsDisplay[$i]);?>
@@ -175,9 +174,12 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
                         ])
                     ])
+                    v++
                 <?php } ?>
                 i++
             <?php } ?>
+            console.log(v);
+            
         }
 
         var correct = 0;
