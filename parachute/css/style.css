@@ -183,6 +183,7 @@ body {
         font-weight: 600;
         font-size: 28px;
         padding: 0.5em;
+        border-radius: 12px;
     }
 
     .para-wrapper {
