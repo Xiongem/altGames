@@ -168,7 +168,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                 <label for="letter">Guess a Letter:</label>
                 <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
             </div>
-            <div class="pushable" onclick="checkLetter()">
+            <div class="pushable" onclick="checkLetter(event)">
                 <span class="shadow"></span>
                 <span class="edge"></span>
                 <span class="front">Check</span>
@@ -219,38 +219,73 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         var wrong = 0;
         var turnCounter = 1;
 
-        function checkLetter() {
-            var word = "<?=$words?>";  
-            word = word.replace(/,/g , '');
-            var output = word.split('');
+        function checkLetter(event) {
+            if (event.key == "Enter") {
+                var word = "<?=$words?>";  
+                word = word.replace(/,/g , '');
+                var output = word.split('');
 
-            var v = $("#letter").val();
-            
-            if (v !== "") {
-                if (output.indexOf(v) != -1) {
-                    console.log('contains ' + v);
-                    $('h2:contains(' + v + ')').css("color", "black");
-                    correct++;
-                    console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
-                    
-                    if (correct == <?=$length?>) {
-                        finishGame(2);
+                var v = $("#letter").val();
+                
+                if (v !== "") {
+                    if (output.indexOf(v) != -1) {
+                        console.log('contains ' + v);
+                        $('h2:contains(' + v + ')').css("color", "black");
+                        correct++;
+                        console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
+                        
+                        if (correct == <?=$length?>) {
+                            finishGame(2);
+                        }
+                        turnTracking();
+                    } else {
+                        console.log(v + " not found");
+                        wrong++;
+                        changeImage(wrong);
+                        turnTracking();
+                        addWrongLetter(v)
                     }
-                    turnTracking();
+                    $("#letter").val('');
+                    $("#letter").focus();
                 } else {
-                    console.log(v + " not found");
-                    wrong++;
-                    changeImage(wrong);
-                    turnTracking();
-                    addWrongLetter(v)
+                    $("#warn").text("Please enter a letter.");
+                    $("#letter").focus();
+                    setTimeout(clearWarn, 1000);
                 }
-                $("#letter").val('');
-                $("#letter").focus();
             } else {
-                $("#warn").text("Please enter a letter.");
-                $("#letter").focus();
-                setTimeout(clearWarn, 1000);
+                var word = "<?=$words?>";  
+                word = word.replace(/,/g , '');
+                var output = word.split('');
+
+                var v = $("#letter").val();
+                
+                if (v !== "") {
+                    if (output.indexOf(v) != -1) {
+                        console.log('contains ' + v);
+                        $('h2:contains(' + v + ')').css("color", "black");
+                        correct++;
+                        console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
+                        
+                        if (correct == <?=$length?>) {
+                            finishGame(2);
+                        }
+                        turnTracking();
+                    } else {
+                        console.log(v + " not found");
+                        wrong++;
+                        changeImage(wrong);
+                        turnTracking();
+                        addWrongLetter(v)
+                    }
+                    $("#letter").val('');
+                    $("#letter").focus();
+                } else {
+                    $("#warn").text("Please enter a letter.");
+                    $("#letter").focus();
+                    setTimeout(clearWarn, 1000);
+                }
             }
+            
         }
 
         function addWrongLetter(letter) {
