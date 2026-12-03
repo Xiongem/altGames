@@ -120,5 +120,5 @@ if ($stmt -> execute() && $stmt -> affected_rows > 0) {
     exit;
 } else {
     // print_r("$stmt -> error");
-    echo $groupID;
+    echo "GroupID: ".$groupID. " GameID: ".$gameID;
 }
