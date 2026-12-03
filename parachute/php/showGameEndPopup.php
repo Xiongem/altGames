@@ -29,7 +29,7 @@ if ($winLose == 2) { ?>
 <?php } elseif ($winLose == 1) { ?>
 <!--//? A group guessed the correct word -->
     <h1>You Win!</h1>
-    <p>Group <?=$groupName?> gets the point!</p>
+    <p>Group <u><?=$groupName?></u> gets the point!</p>
     <div class="button-wrapper">
         <div class="pushable" onclick="updatePoints(<?=$gameID?>, <?=$groupID?>)">
             <span class="shadow"></span>
