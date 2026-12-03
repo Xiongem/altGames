@@ -42,6 +42,11 @@
         display: flex;
         justify-content: center;
     }
+    .qr-code-container {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
 }
 /**
 /** --------------------------------------------

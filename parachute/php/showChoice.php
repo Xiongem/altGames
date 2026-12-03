@@ -31,66 +31,30 @@ if ($choice == "inPerson") { ?>
         <h2 class="para-title">Scan the QR code below</h2>
     </div>
     <div class="qr-code-container">
-        <div class="qr-code"></div>
+        <div id="qrcode"></div>
     </div>
-    <input type="hidden" id="input_text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?= $gameID ?>">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <input type="hidden" id="text" value="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>">
+    <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
     <script>
-        let qr_code_element = document.querySelector(".qr-code");
-
         $(document).ready(function() {
-            let user_input = document.querySelector("#input_text");
-            if (user_input.value != "") {
-                if (qr_code_element.childElementCount == 0) {
-                generate(user_input);
-                } else {
-                qr_code_element.innerHTML = "";
-                generate(user_input);
-                }
-            } else {
-                console.log("not valid input");
-                qr_code_element.style = "display: none";
-            }
+            generateQR()
         });
 
-        function generate(user_input) {
-            qr_code_element.style = "";
+        function generateQR() {
+            const text = document.getElementById("text").value;
 
-            let qrcode = new QRCode(qr_code_element, {
-                text: `${user_input.value}`,
-                width: 180, //128
-                height: 180,
-                colorDark: "#000000",
-                colorLight: "#ffffff",
-                correctLevel: QRCode.CorrectLevel.H
-            });
-
-            let download = document.createElement("button");
-            qr_code_element.appendChild(download);
-
-            let download_link = document.createElement("a");
-            download_link.setAttribute("download", "qr_code.png");
-            download_link.innerHTML = `Download`;
-
-            download.appendChild(download_link);
-
-            let qr_code_img = document.querySelector(".qr-code img");
-            let qr_code_canvas = document.querySelector("canvas");
-
-            if (qr_code_img.getAttribute("src") == null) {
-                setTimeout(() => {
-                download_link.setAttribute("href", `${qr_code_canvas.toDataURL()}`);
-                }, 300);
-            } else {
-                setTimeout(() => {
-                download_link.setAttribute("href", `${qr_code_img.getAttribute("src")}`);
-                }, 300);
-            }
+            if (!text) {
+                alert("Please enter text or URL");
+                return;
             }
 
-            generate({
-                value: "https://codepen.io/coding_dev_"
-            });
+            document.getElementById("qrcode").innerHTML = "";
 
+            new QRCode(document.getElementById("qrcode"), {
+                text: text,
+                width: 200,
+                height: 200
+            });
+        }
     </script>
 <?php }
