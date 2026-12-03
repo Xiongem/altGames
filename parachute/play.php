@@ -429,7 +429,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         }
 
         function goBackSame() {
-            window.location.href = "/insider/gm.php?gameID=<?= $gameID ?>";
+            window.location.href = "/parachute/word.php?gameID=<?= $gameID ?>";
         }
     </script>
 <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
