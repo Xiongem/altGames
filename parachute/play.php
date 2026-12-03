@@ -159,7 +159,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         });
         function displayWords() {
             var i = 1;
-            var length = 0;
+            var wordLength = 0;
             <?php foreach ($wordsDisplay as $key => $value) {
                 $wordsDisplay[$i] = $value;
                 $displayWord[$i] = str_split($wordsDisplay[$i]);?>
@@ -174,7 +174,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             $('<h2/>',{ "class": "letter", text: "<?=$value?>" })
                         ])
                     ])
-                    length++
+                    wordLength++
                 <?php } ?>
                 i++
             <?php } ?>            
@@ -196,7 +196,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     console.log('contains ' + v);
                     $('h2:contains(' + v + ')').css("color", "black");
                     correct++;
-                    console.log(length);
+                    console.log(wordLength);
                     
                     turnTracking();
                 } else {
