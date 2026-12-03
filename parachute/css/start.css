@@ -125,10 +125,7 @@
         justify-content: center;
         margin: 0.5em 0;
     }
-    .submitBtn {
-        display: none;
-    }
-    #wiggle-right, #wiggle-left {
+    #wiggle-right, #wiggle-left, #submitBtn {
         display: none;
     }
 }
