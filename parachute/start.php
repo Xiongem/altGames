@@ -26,8 +26,10 @@ dbConnect();
         <h1 class="para-title">Parachute</h1>
     </div>
     <div class="wrapper">
-        <img class="wobble-hor-top" id="wiggle-left" src="/parachute/images/parachute.png" alt="black and white stick figure parachuting">
-    
+        <div class="wobble-wrapper">
+            <img class="wobble-hor-top" id="wiggle-left" src="/parachute/images/parachute.png" alt="black and white stick figure parachuting">
+        </div>
+
         <div class="group-wrapper">
             <form action="php/process-start.php" method="post" class="group-content" id="groupForm">
                 <div class="select-wrapper">
@@ -54,7 +56,9 @@ dbConnect();
             </form>
         </div>
 
-        <img class="wobble-hor-top" id="wiggle-right" src="/parachute/images/parachuteBackwards.png" alt="black and white stick figure parachuting">
+        <div class="wobble-wrapper">
+            <img class="wobble-hor-top" id="wiggle-right" src="/parachute/images/parachuteBackwards.png" alt="black and white stick figure parachuting">
+        </div>
     </div>
     <script>
         function createGroupInputs() {

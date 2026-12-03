@@ -148,6 +148,15 @@
         flex-direction: row;
         justify-content: space-evenly;
     }
+    .wobble-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 30%;
+    }
+    .select-wrapper {
+        width: 40%;
+    }
 }
 /**
 /** ----------------------------------------
