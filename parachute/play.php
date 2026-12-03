@@ -177,9 +177,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     length++
                 <?php } ?>
                 i++
-            <?php } ?>
-            console.log(v);
-            
+            <?php } ?>            
         }
 
         var correct = 0;
