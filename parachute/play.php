@@ -12,6 +12,8 @@ $sql = "SELECT * FROM `games` WHERE `gameID` = $gameID";
             $groups = explode(",", $game["groups"]);
             $groupNumber = $game["group_number"];
 
+            echo count($wordsDisplay);
+
 $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     $result2 = $_SESSION["conn"]->query($sql2);
         $point = $result2->fetch_assoc();
