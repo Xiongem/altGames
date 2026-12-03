@@ -12,8 +12,13 @@ $gameID = $_POST["gameID"];
 
 $winLose = $_POST["winLose"];
 
-$groupID = $_POST["groupID"];
-$groupName = $_POST["groupName"];
+if (isset($_POST["groupID"])) {
+    $groupID = $_POST["groupID"];
+}
+if (isset($_POST["groupName"])) {
+    $groupName = $_POST["groupName"];
+}
+
 
 if ($winLose == 2) { ?> 
 <!--//? Filled out all the letters but no one guessed the correct word -->
