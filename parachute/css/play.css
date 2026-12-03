@@ -218,7 +218,7 @@
         flex-wrap: wrap;
     }
     .letter-wrapper {
-        min-width: 2em;
+        min-width: 3em;
         border-bottom: 2px solid black;
         /* padding: 0 0.5em; */
         margin: 0 0.5em;
