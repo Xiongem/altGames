@@ -119,5 +119,5 @@ if ($stmt -> execute() && $stmt -> affected_rows > 0) {
 
     exit;
 } else {
-    echo "could not update points";
+    print_r("$stmt -> error");
 }
