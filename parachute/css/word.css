@@ -43,7 +43,7 @@
         justify-content: center;
     }
     .qr-code-container {
-        display: flex;
+        display: none;
         justify-content: center;
         width: 100%;
         margin-bottom: 2em;
@@ -58,6 +58,9 @@
         margin: 3em 0;
     }
     #begin {
+        display: none;
+    }
+    #close {
         display: none;
     }
 }
