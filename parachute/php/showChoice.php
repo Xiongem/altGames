@@ -30,14 +30,13 @@ if ($choice == "inPerson") { ?>
 <?php } elseif ($choice == "online") { ?>
     <div class="para-title-wrapper">
         <h2 class="para-title">Scan the QR code below</h2>
-    </div>
-    <div class="qr-wrapper">
         <ion-icon size="large" name="caret-down-outline" id="open" onclick="showQRCode()"></ion-icon>
         <ion-icon size="large" name="caret-down-outline" id="close" onclick="closeQRCode()"></ion-icon>
-        <div class="qr-code-container" id="qrCode">
-            <div class="sqrcode"></div>
-            <div class="qrcode"></div>
-        </div>
+    </div>
+
+    <div class="qr-code-container" id="qrCode">
+        <div class="sqrcode"></div>
+        <div class="qrcode"></div>
     </div>
     <h2>Or click this link:</h2>
     <a href="https://altjetgames.com/parachute/wordOnline.php?gameID=<?=$gameID?>"><h1>Start!</h1></a>
