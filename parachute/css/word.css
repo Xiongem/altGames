@@ -6,6 +6,7 @@
 @media only screen and (min-width: 200px) {
     .para-title-wrapper {
         padding: 0 1em;
+        display: flex;
     }
     .choice-wrapper {
         display: flex;
