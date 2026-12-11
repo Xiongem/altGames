@@ -304,7 +304,7 @@
         height: fit-content; */
         display: grid;
         /* grid-template-columns: repeat(3, 1fr); */
-        grid-template-columns: 20% 60% 80%;
+        grid-template-columns: 20% 60% 20%;
         grid-template-rows: repeat(2, 1fr);
         max-height: 100vh;
     }
