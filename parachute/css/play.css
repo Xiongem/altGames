@@ -299,9 +299,27 @@
 /***/
 @media only screen and (min-width: 1024px) {
     .layout-wrapper {
-        flex-direction: row;
+        /* flex-direction: row;
         padding: 0 1em;
-        height: fit-content;
+        height: fit-content; */
+        display: grid;
+        /* grid-template-columns: repeat(3, 1fr); */
+        grid-template-columns: 20% 60% 80%;
+        grid-template-rows: repeat(2, 1fr);
+        max-height: 100vh;
+    }
+    .div1 {
+        grid-row: span 2 / span 2;
+    }
+
+
+    .div3 {
+        grid-row: span 2 / span 2;
+    }
+
+    .div4 {
+        grid-column-start: 2;
+        grid-row-start: 2;
     }
     .groups-wrapper {
         flex-direction: column;

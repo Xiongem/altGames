@@ -104,7 +104,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     <?= makeNav() ?>
     <div class="para-wrapper">
         <div class="layout-wrapper">
-            <div class="groups-wrapper">
+            <div class="groups-wrapper div1">
                 <?php 
                 $i = 0;
                 foreach ($groups as $key => $groupName) {
@@ -152,37 +152,38 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     </div>
                 <?php } ?>
             </div>
-            <div class="image-wrapper">
+            <div class="image-wrapper div2">
                 <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
             </div>
-            <div class="not-included-wrapper">
+            <div class="not-included-wrapper div3">
                 <label class="warn">Not in Word:</label>
                 <div class="not-included" id="notIncluded"></div>
             </div>
-        </div>
-        <div class="content-wrapper">
-            <div class="words" id="words"></div>
-        </div>
-        <div class="check-wrapper" id="checkWrapper">
-            <div class="input-wrapper">
-                <label for="letter">Guess a Letter:</label>
-                <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
+        
+            <div class="content-wrapper div4">
+                <div class="words" id="words"></div>
+                <div class="check-wrapper" id="checkWrapper">
+                    <div class="input-wrapper">
+                        <label for="letter">Guess a Letter:</label>
+                        <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
+                    </div>
+                    <div class="pushable" onclick="checkLetter(event)">
+                        <span class="shadow"></span>
+                        <span class="edge"></span>
+                        <span class="front">Check</span>
+                    </div>
+                </div>
+                <div class="finish-wrapper" id="finishWrapper">
+                    <div class="pushable" onclick="showRestartPopup()">
+                        <span class="shadow"></span>
+                        <span class="edge"></span>
+                        <span class="front">Play Again?</span>
+                    </div>
+                </div>
+                <div class="warn-wrapper">
+                    <div class="warn" id="warn"></div>
+                </div>
             </div>
-            <div class="pushable" onclick="checkLetter(event)">
-                <span class="shadow"></span>
-                <span class="edge"></span>
-                <span class="front">Check</span>
-            </div>
-        </div>
-        <div class="finish-wrapper" id="finishWrapper">
-            <div class="pushable" onclick="showRestartPopup()">
-                <span class="shadow"></span>
-                <span class="edge"></span>
-                <span class="front">Play Again?</span>
-            </div>
-        </div>
-        <div class="warn-wrapper">
-            <div class="warn" id="warn"></div>
         </div>
     </div>
 
