@@ -102,87 +102,85 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         </div>
     </div>
     <?= makeNav() ?>
-    <div class="para-wrapper">
-        <div class="layout-wrapper">
-            <div class="groups-wrapper div1">
-                <?php 
-                $i = 0;
-                foreach ($groups as $key => $groupName) {
-                    $i++?>
-                    <div class="group gradient-border" id="<?=$i?>" onclick='finishGame(1, "<?=$groupName?>", <?=$i?>);'>
-                        <div class="inner-wrapper">
-                            <div class="name-wrapper">
-                                <?=$groupName?>
-                            </div>
-                            <div class="points-wrapper">
-                                <?php switch ($i) {
-                                    case 1:
-                                        echo "Points: ".$points1;
-                                        break;
-                                    
-                                    case 2:
-                                        echo "Points: ".$points2;
-                                        break;
-
-                                    case 3:
-                                        echo "Points: ".$points3;
-                                        break;
-
-                                    case 4:
-                                        echo "Points: ".$points4;
-                                        break;
-
-                                    case 5:
-                                        echo "Points: ".$points5;
-                                        break;
-
-                                    case 6:
-                                        echo "Points: ".$points6;
-                                        break;
-
-                                    case 7:
-                                        echo "Points: ".$points7;
-                                        break;
-                                }?>
-                            </div>
+    <div class="layout-wrapper">
+        <div class="groups-wrapper div1">
+            <?php 
+            $i = 0;
+            foreach ($groups as $key => $groupName) {
+                $i++?>
+                <div class="group gradient-border" id="<?=$i?>" onclick='finishGame(1, "<?=$groupName?>", <?=$i?>);'>
+                    <div class="inner-wrapper">
+                        <div class="name-wrapper">
+                            <?=$groupName?>
                         </div>
-                        <div class="inner-wrapper">
-                            <ion-icon size="large" name="add-circle"></ion-icon>
+                        <div class="points-wrapper">
+                            <?php switch ($i) {
+                                case 1:
+                                    echo "Points: ".$points1;
+                                    break;
+                                
+                                case 2:
+                                    echo "Points: ".$points2;
+                                    break;
+
+                                case 3:
+                                    echo "Points: ".$points3;
+                                    break;
+
+                                case 4:
+                                    echo "Points: ".$points4;
+                                    break;
+
+                                case 5:
+                                    echo "Points: ".$points5;
+                                    break;
+
+                                case 6:
+                                    echo "Points: ".$points6;
+                                    break;
+
+                                case 7:
+                                    echo "Points: ".$points7;
+                                    break;
+                            }?>
                         </div>
                     </div>
-                <?php } ?>
-            </div>
-            <div class="image-wrapper div2">
-                <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
-            </div>
-            <div class="not-included-wrapper div3">
-                <label class="warn">Not in Word:</label>
-                <div class="not-included" id="notIncluded"></div>
-            </div>
-        
-            <div class="content-wrapper div4">
-                <div class="words" id="words"></div>
-                <div class="check-wrapper" id="checkWrapper">
-                    <div class="input-wrapper">
-                        <label for="letter">Guess a Letter:</label>
-                        <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
-                    </div>
-                    <div class="pushable" onclick="checkLetter(event)">
-                        <span class="shadow"></span>
-                        <span class="edge"></span>
-                        <span class="front">Check</span>
+                    <div class="inner-wrapper">
+                        <ion-icon size="large" name="add-circle"></ion-icon>
                     </div>
                 </div>
-                <div class="finish-wrapper" id="finishWrapper">
-                    <div class="pushable" onclick="showRestartPopup()">
-                        <span class="shadow"></span>
-                        <span class="edge"></span>
-                        <span class="front">Play Again?</span>
-                    </div>
+            <?php } ?>
+        </div>
+        <div class="image-wrapper div2">
+            <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
+        </div>
+        <div class="not-included-wrapper div3">
+            <label class="warn">Not in Word:</label>
+            <div class="not-included" id="notIncluded"></div>
+        </div>
+    
+        <div class="content-wrapper div4">
+            <div class="words" id="words"></div>
+            <div class="check-wrapper" id="checkWrapper">
+                <div class="input-wrapper">
+                    <label for="letter">Guess a Letter:</label>
+                    <input type="text" name="letter" class="type-letter input" id="letter" maxlength="1" autocapitalize="off">
                 </div>
-                <div class="warn-wrapper">
-                    <div class="warn" id="warn"></div>
+                <div class="pushable" onclick="checkLetter(event)">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Check</span>
                 </div>
+            </div>
+            <div class="finish-wrapper" id="finishWrapper">
+                <div class="pushable" onclick="showRestartPopup()">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front">Play Again?</span>
+                </div>
+            </div>
+            <div class="warn-wrapper">
+                <div class="warn" id="warn"></div>
             </div>
         </div>
     </div>
