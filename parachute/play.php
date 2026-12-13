@@ -155,7 +155,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
             <img class="game-image" id="gameImage" src="/parachute/images/game_image.png">
         </div>
         <div class="not-included-wrapper div3">
-            <label class="warn">Not in Word:</label>
+            <h3 class="warn">Not in Word:</h3>
             <div class="not-included" id="notIncluded"></div>
         </div>
     
