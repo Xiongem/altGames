@@ -170,9 +170,9 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             id="letter" 
                             maxlength="1" 
                             autocapitalize="off"
-                            onkeypress="checkLetter(event)">
+                            onkeydown="checkLetter(event)">
                 </div>
-                <div class="pushable" onclick="checkLetter()">
+                <div class="pushable" onclick="checkLetter(event)">
                     <span class="shadow"></span>
                     <span class="edge"></span>
                     <span class="front">Check</span>
