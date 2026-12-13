@@ -363,6 +363,9 @@
     .content-wrapper, .finish-wrapper {
         margin: 3em 0;
     }
+    .check-wrapper {
+        margin: 1.5em 0 0 0;
+    }
     .word-wrapper {
         margin: 0 1.5em;
     }
