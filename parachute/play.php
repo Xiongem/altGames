@@ -219,7 +219,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         var turnCounter = 1;
 
         function checkLetter(event) {
-            if (event.keyCode === 13) {
+            if (event.keyCode === 13 || event.key == "Enter") {
                 var word = "<?=$words?>";  
                 word = word.replace(/,/g , '');
                 var output = word.split('');
