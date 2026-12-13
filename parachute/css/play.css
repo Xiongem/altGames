@@ -306,8 +306,8 @@
         /* grid-template-columns: repeat(3, 1fr); */
         grid-template-columns: 20% 60% 20%;
         /* grid-template-rows: repeat(2, 1fr); */
-        grid-template-rows: 80% 20%;
-        max-height: 100%;
+        grid-template-rows: 70% 30%;
+        max-height: 100vh;
     }
     .div1 {
         grid-row: span 2 / span 2;
@@ -357,7 +357,7 @@
         width: 60%;
     }
     .content-wrapper, .finish-wrapper {
-        margin: 0 0 3em 0;
+        margin: 3em 0;
     }
     .word-wrapper {
         margin: 0 1.5em;
