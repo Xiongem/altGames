@@ -170,9 +170,9 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                             id="letter" 
                             maxlength="1" 
                             autocapitalize="off"
-                            onkeyup="checkLetter(event)">
+                            onkeydown="checkLetterEnter(event)">
                 </div>
-                <div class="pushable" onclick="checkLetter(event)">
+                <div class="pushable" onclick="checkLetter()">
                     <span class="shadow"></span>
                     <span class="edge"></span>
                     <span class="front">Check</span>
@@ -226,7 +226,40 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         var correct = 0;
         var wrong = 0;        
 
-        function checkLetter(event) {
+        function checkLetter() {
+            var word = "<?=$words?>";  
+            word = word.replace(/,/g , '');
+            var output = word.split('');
+
+            var v = $("#letter").val();
+            
+            if (v !== "") {
+                if (output.indexOf(v) != -1) {
+                    console.log('contains ' + v);
+                    $('h2:contains(' + v + ')').css("color", "black");
+                    correct++;
+                    console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
+                    
+                    if (correct == <?=$length?>) {
+                        finishGame(2);
+                    }
+                    turnTracking();
+                } else {
+                    console.log(v + " not found");
+                    wrong++;
+                    changeImage(wrong);
+                    turnTracking();
+                    addWrongLetter(v)
+                }
+                $("#letter").val('');
+                $("#letter").focus();
+            } else {
+                $("#warn").text("Please enter a letter.");
+                $("#letter").focus();
+                setTimeout(clearWarn, 1000);
+            }
+        }
+        function checkLetterEnter(event) {
             if (event.keyCode === 13 || event.key == "Enter") {
                 var word = "<?=$words?>";  
                 word = word.replace(/,/g , '');
@@ -259,40 +292,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     $("#letter").focus();
                     setTimeout(clearWarn, 1000);
                 }
-            } else {
-                var word = "<?=$words?>";  
-                word = word.replace(/,/g , '');
-                var output = word.split('');
-
-                var v = $("#letter").val();
-                
-                if (v !== "") {
-                    if (output.indexOf(v) != -1) {
-                        console.log('contains ' + v);
-                        $('h2:contains(' + v + ')').css("color", "black");
-                        correct++;
-                        console.log("Number of guesses: " + correct + " legnth: " + <?=$length?>);
-                        
-                        if (correct == <?=$length?>) {
-                            finishGame(2);
-                        }
-                        turnTracking();
-                    } else {
-                        console.log(v + " not found");
-                        wrong++;
-                        changeImage(wrong);
-                        turnTracking();
-                        addWrongLetter(v)
-                    }
-                    $("#letter").val('');
-                    $("#letter").focus();
-                } else {
-                    $("#warn").text("Please enter a letter.");
-                    $("#letter").focus();
-                    setTimeout(clearWarn, 1000);
-                }
             }
-            
         }
 
         function addWrongLetter(letter) {
