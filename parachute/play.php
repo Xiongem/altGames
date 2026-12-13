@@ -223,6 +223,8 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         var correct = 0;
         var wrong = 0;
         var turnCounter = Math.ceil(Math.random() * 7);
+        console.log(turnCounter);
+        
 
         function checkLetter(event) {
             if (event.keyCode === 13 || event.key == "Enter") {
