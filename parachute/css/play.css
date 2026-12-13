@@ -370,4 +370,7 @@
     .word-wrapper {
         margin: 0 1.5em;
     }
+    .warn-wrapper {
+        height: 2em;
+    }
 }
