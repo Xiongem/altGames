@@ -330,7 +330,7 @@
     }
     .groups-wrapper {
         flex-direction: column;
-        justify-content: flex-start;
+        justify-content: space-evenly;
         align-items: center;
         /* width: 20%; */
         height: 100%;
