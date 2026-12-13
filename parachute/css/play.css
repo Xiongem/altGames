@@ -308,6 +308,7 @@
         /* grid-template-rows: repeat(2, 1fr); */
         grid-template-rows: 65% 35%;
         height: 100%;
+        margin-bottom: 3em;
     }
     .div1 {
         grid-row: span 2 / span 2;
@@ -362,7 +363,7 @@
         font-size: 36px;
     }
     .content-wrapper, .finish-wrapper {
-        margin: 3em 0;
+        margin: 3em 0 0 0;
     }
     .check-wrapper {
         margin: 2em 0 1em 0;
