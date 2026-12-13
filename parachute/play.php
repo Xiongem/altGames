@@ -192,9 +192,12 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     </div>
 
     <script>
+        var turnCounter = Math.ceil(Math.random() * 7);
+        console.log(turnCounter);
+
         $(document).ready(function() {
             displayWords();
-            $('#1').addClass("turn");
+            $('#'+turnCounter).addClass("turn");
             $("#letter").focus();
         });
         function displayWords() {
@@ -221,10 +224,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
         }
 
         var correct = 0;
-        var wrong = 0;
-        var turnCounter = Math.ceil(Math.random() * 7);
-        console.log(turnCounter);
-        
+        var wrong = 0;        
 
         function checkLetter(event) {
             if (event.keyCode === 13 || event.key == "Enter") {
