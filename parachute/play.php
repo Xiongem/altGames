@@ -404,17 +404,15 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                }, 300);
+                }, 500);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end3.png");
-                }, 600);
+                }, 1000);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end4.png");
-                    
-                    $('h2').css("color", "black");
-                }, 900);
+                }, 1500);
 
                 $("#checkWrapper").hide();
                 $("#finishWrapper").css("display", "flex");
@@ -426,6 +424,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
             var endPopup = document.getElementById("endPopup");
             endPopup.scrollIntoView();
             setTimeout(hideBackground, 500);
+            $('h2').css("color", "black");
 
             gameID = <?=$gameID?>;
 
