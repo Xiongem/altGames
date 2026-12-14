@@ -404,15 +404,15 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end2.png");
-                }, 500);
+                }, 400);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end3.png");
-                }, 1000);
+                }, 800);
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end4.png");
-                }, 1500);
+                }, 1200);
 
                 $("#checkWrapper").hide();
                 $("#finishWrapper").css("display", "flex");
