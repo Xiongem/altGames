@@ -192,7 +192,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
     </div>
 
     <script>
-        var turnCounter = Math.ceil(Math.random() * 7);
+        var turnCounter = Math.ceil(Math.random() * <?=$groupNumber?>);
         console.log(turnCounter);
 
         $(document).ready(function() {
