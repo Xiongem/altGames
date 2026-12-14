@@ -392,7 +392,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
                     case 5:
                         $("#gameImage").attr("src", "/parachute/images/parachute5.png")
                         
-                        setTimeout(gameOver, 200);
+                        setTimeout(gameOver, 400);
                         break;
                 
                     default:
