@@ -412,6 +412,7 @@ $sql2 = "SELECT * FROM `groups` WHERE `gameID` = $gameID";
 
                 setTimeout(function() {
                     $("#gameImage").attr("src", "/parachute/images/game_end4.png");
+                    $('h2').css("color", "black");
                 }, 1200);
 
                 $("#checkWrapper").hide();
