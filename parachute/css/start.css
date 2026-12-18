@@ -133,6 +133,9 @@
     #wiggle-right, #wiggle-left, #submitBtn {
         display: none;
     }
+    .para-title {
+        font-size: 68px;
+    }
 }
 /**
 /** --------------------------------------------
